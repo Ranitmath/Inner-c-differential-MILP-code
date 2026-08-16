@@ -2,7 +2,7 @@
 ======================================================================
 Rounds = 4, c = 4
 Set parameter Username
-Academic license - for non-commercial use only - expires 2027-07-04
+Gurobi license/header information redacted for public release.
 Set parameter Threads to value 10
 c = 4
 Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
