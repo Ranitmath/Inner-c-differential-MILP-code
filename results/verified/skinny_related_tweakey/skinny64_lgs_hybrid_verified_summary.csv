@@ -1,0 +1,4 @@
+trail,description,first_layer_weight,later_round_weight,total_weight,probability,gain_over_ordinary_bits,probability_factor,final_state,verified
+ordinary_baseline,"ordinary Table-14 baseline, all first-round c=1",8.000000000000,12.000000000000,20.000000000000,2^-20.000000000000,0.000000000000,1.000000000000,2202020000520202,YES
+cellwise_nontrivial,cell-wise first-round c_i forced nontrivial,6.660149997115,13.000000000000,19.660149997115,2^-19.660149997115,0.339850002885,1.265625000000,2202020000520202,YES
+cellwise_all,"cell-wise first-round c_i in {1,...,15}; best found improvement",6.245112497837,13.000000000000,19.245112497837,2^-19.245112497837,0.754887502163,1.687500000000,2202020000520202,YES
