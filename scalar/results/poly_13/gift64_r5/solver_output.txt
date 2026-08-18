@@ -1,0 +1,1021 @@
+INNER_C_POLY = 0x13
+
+======================================================================
+GIFT-64: Rounds = 5, c = 1
+Set parameter Username
+Set parameter Threads to value 2
+Read parameters from file gurobi.env
+Academic license - for non-commercial use only - expires 2027-07-04
+c = 1
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 8704 columns and 59200 nonzeros
+Model fingerprint: 0xd5c02e78
+Variable types: 0 continuous, 8704 integer (8704 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+00]
+  Objective range  [1e+00, 3e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 1488 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7216 columns, 33440 nonzeros
+Variable types: 0 continuous, 7216 integer (7216 binary)
+Found heuristic solution: objective 46.0000000
+Found heuristic solution: objective 31.0000000
+
+Root relaxation: objective 3.820844e+00, 877 iterations, 0.04 seconds (0.10 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.82084    0  514   31.00000    3.82084  87.7%     -    0s
+H    0     0                      18.0000000    3.82084  78.8%     -    0s
+     0     0    5.86109    0  283   18.00000    5.86109  67.4%     -    0s
+     0     0   10.77371    0  185   18.00000   10.77371  40.1%     -    0s
+     0     0   11.33725    0  439   18.00000   11.33725  37.0%     -    1s
+     0     0   11.45890    0  509   18.00000   11.45890  36.3%     -    1s
+     0     0   11.46707    0  502   18.00000   11.46707  36.3%     -    1s
+     0     0   11.72035    0  493   18.00000   11.72035  34.9%     -    1s
+     0     0   11.94787    0  518   18.00000   11.94787  33.6%     -    1s
+     0     0   11.94906    0  513   18.00000   11.94906  33.6%     -    1s
+     0     0   12.06159    0  518   18.00000   12.06159  33.0%     -    1s
+     0     0   12.16774    0  525   18.00000   12.16774  32.4%     -    1s
+     0     0   12.23071    0  531   18.00000   12.23071  32.1%     -    2s
+     0     0   12.23111    0  528   18.00000   12.23111  32.0%     -    2s
+     0     2   12.38193    0  528   18.00000   12.38193  31.2%     -    2s
+*   16     8               6      17.0000000   13.36485  21.4%   426    2s
+
+Cutting planes:
+  Gomory: 1
+  MIR: 2
+  Zero half: 26
+
+Explored 98 nodes (23498 simplex iterations) in 3.86 seconds (6.87 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 4: 17 18 31 46 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [12, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+Final state cells     : [0, 0, 0, 0, 4, 0, 0, 4, 0, 0, 0, 0, 1, 0, 0, 1]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 17.0
+
+======================================================================
+GIFT-64: Rounds = 5, c = 2
+c = 2
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9504 columns and 64544 nonzeros
+Model fingerprint: 0x1fe5e34f
+Variable types: 0 continuous, 9504 integer (9504 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2000 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7504 columns, 34544 nonzeros
+Variable types: 0 continuous, 7504 integer (7504 binary)
+Found heuristic solution: objective 18.4150375
+
+Root relaxation: objective 3.835379e+00, 832 iterations, 0.04 seconds (0.10 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.83538    0  304   18.41504    3.83538  79.2%     -    0s
+H    0     0                      16.4150375    3.83538  76.6%     -    0s
+     0     0    5.91510    0  497   16.41504    5.91510  64.0%     -    0s
+     0     0    9.52466    0  480   16.41504    9.52466  42.0%     -    0s
+     0     0   10.31234    0  521   16.41504   10.31234  37.2%     -    0s
+     0     0   10.65926    0  466   16.41504   10.65926  35.1%     -    1s
+     0     0   10.67183    0  500   16.41504   10.67183  35.0%     -    1s
+     0     0   10.82125    0  520   16.41504   10.82125  34.1%     -    1s
+     0     0   10.82292    0  512   16.41504   10.82292  34.1%     -    1s
+     0     0   10.82422    0  510   16.41504   10.82422  34.1%     -    1s
+     0     2   11.02039    0  509   16.41504   11.02039  32.9%     -    1s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 9
+
+Explored 56 nodes (14904 simplex iterations) in 2.70 seconds (4.94 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.415 18.415 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.641503749928e+01, best bound 1.641503749928e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [2, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+Round 3 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0]
+Round 4 input cells : [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0]
+Round 4 output cells: [0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0]
+Final state cells     : [0, 0, 0, 2, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 4]
+round-0 a=0,b!=0 cells: [0]
+*** OPTIMUM USES ZERO-OFFSET ACTIVE TRANSITION(S) ***
+Objective weight      : 16.415037499278846
+
+======================================================================
+GIFT-64: Rounds = 5, c = 3
+c = 3
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9632 columns and 65424 nonzeros
+Model fingerprint: 0xad4d4ef6
+Variable types: 0 continuous, 9632 integer (9632 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2224 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7408 columns, 34016 nonzeros
+Variable types: 0 continuous, 7408 integer (7408 binary)
+Found heuristic solution: objective 27.2451125
+
+Root relaxation: objective 4.184309e+00, 896 iterations, 0.05 seconds (0.11 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.18431    0  368   27.24511    4.18431  84.6%     -    0s
+H    0     0                      16.8300750    4.18431  75.1%     -    0s
+     0     0    6.53642    0  431   16.83007    6.53642  61.2%     -    0s
+     0     0   10.17295    0  445   16.83007   10.17295  39.6%     -    0s
+     0     0   10.78443    0  340   16.83007   10.78443  35.9%     -    0s
+     0     0   11.04005    0  518   16.83007   11.04005  34.4%     -    0s
+     0     0   11.32076    0  447   16.83007   11.32076  32.7%     -    0s
+     0     0   11.37297    0  456   16.83007   11.37297  32.4%     -    0s
+     0     0   11.37297    0  457   16.83007   11.37297  32.4%     -    0s
+     0     0   11.37574    0  456   16.83007   11.37574  32.4%     -    1s
+     0     2   11.62601    0  454   16.83007   11.62601  30.9%     -    1s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 14
+
+Explored 32 nodes (13695 simplex iterations) in 2.27 seconds (4.46 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.8301 27.2451 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [0, 6, 0, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [0, 2, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0]
+Round 3 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8]
+Round 3 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]
+Round 4 input cells : [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2]
+Round 4 output cells: [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5]
+Final state cells     : [0, 0, 0, 1, 8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 4
+c = 4
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9552 columns and 64896 nonzeros
+Model fingerprint: 0x5e4c54b4
+Variable types: 0 continuous, 9552 integer (9552 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2128 columns
+Presolve time: 0.08s
+Presolved: 722 rows, 7424 columns, 34240 nonzeros
+Variable types: 0 continuous, 7424 integer (7424 binary)
+Found heuristic solution: objective 20.8300750
+
+Root relaxation: objective 4.045725e+00, 896 iterations, 0.08 seconds (0.11 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04572    0  552   20.83007    4.04572  80.6%     -    0s
+H    0     0                      19.2451125    4.04572  79.0%     -    0s
+     0     0    5.50656    0  396   19.24511    5.50656  71.4%     -    0s
+     0     0    9.67081    0  405   19.24511    9.67081  49.7%     -    1s
+     0     0    9.67269    0  406   19.24511    9.67269  49.7%     -    1s
+     0     0   10.19086    0  333   19.24511   10.19086  47.0%     -    1s
+     0     0   10.52306    0  430   19.24511   10.52306  45.3%     -    1s
+H    0     0                      18.8300750   10.52306  44.1%     -    1s
+     0     0   10.78839    0  379   18.83007   10.78839  42.7%     -    1s
+     0     0   10.81854    0  462   18.83007   10.81854  42.5%     -    1s
+     0     0   10.81870    0  458   18.83007   10.81870  42.5%     -    1s
+     0     2   11.09037    0  458   18.83007   11.09037  41.1%     -    1s
+*   10     8               3      17.0000000   11.45857  32.6%   418    2s
+
+Cutting planes:
+  Gomory: 2
+  Zero half: 9
+
+Explored 68 nodes (20714 simplex iterations) in 3.31 seconds (5.86 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 4: 17 18.8301 19.2451 20.8301 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [12, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 17.0
+
+======================================================================
+GIFT-64: Rounds = 5, c = 5
+c = 5
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9536 columns and 64816 nonzeros
+Model fingerprint: 0x4c219cbf
+Variable types: 0 continuous, 9536 integer (9536 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2176 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7360 columns, 33744 nonzeros
+Variable types: 0 continuous, 7360 integer (7360 binary)
+Found heuristic solution: objective 32.6601500
+
+Root relaxation: objective 4.040138e+00, 812 iterations, 0.03 seconds (0.08 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04014    0  456   32.66015    4.04014  87.6%     -    0s
+H    0     0                      20.6601500    4.04014  80.4%     -    0s
+     0     0    4.73719    0  302   20.66015    4.73719  77.1%     -    0s
+     0     0    9.99463    0  443   20.66015    9.99463  51.6%     -    0s
+     0     0   10.32900    0  201   20.66015   10.32900  50.0%     -    0s
+     0     0   10.79251    0  511   20.66015   10.79251  47.8%     -    0s
+     0     0   10.79578    0  476   20.66015   10.79578  47.7%     -    0s
+     0     0   11.08803    0  472   20.66015   11.08803  46.3%     -    0s
+     0     0   11.14599    0  480   20.66015   11.14599  46.1%     -    0s
+     0     0   11.15046    0  483   20.66015   11.15046  46.0%     -    0s
+     0     0   11.15256    0  481   20.66015   11.15256  46.0%     -    0s
+     0     2   11.54412    0  481   20.66015   11.54412  44.1%     -    1s
+*    6     6               2      19.2451125   11.72307  39.1%   618    1s
+*   15    11               5      16.8300750   12.07284  28.3%   523    2s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 15
+
+Explored 133 nodes (26337 simplex iterations) in 3.91 seconds (7.37 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 4: 16.8301 19.2451 20.6601 32.6601 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 6
+c = 6
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9584 columns and 65152 nonzeros
+Model fingerprint: 0x0c0aee85
+Variable types: 0 continuous, 9584 integer (9584 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2160 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7424 columns, 34240 nonzeros
+Variable types: 0 continuous, 7424 integer (7424 binary)
+Found heuristic solution: objective 19.8300750
+
+Root relaxation: objective 3.932485e+00, 810 iterations, 0.04 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.93249    0  493   19.83007    3.93249  80.2%     -    0s
+H    0     0                      16.4150375    3.93249  76.0%     -    0s
+     0     0    6.06748    0  286   16.41504    6.06748  63.0%     -    0s
+     0     0    9.74081    0  407   16.41504    9.74081  40.7%     -    1s
+     0     0    9.77258    0  389   16.41504    9.77258  40.5%     -    1s
+     0     0   10.13014    0  324   16.41504   10.13014  38.3%     -    1s
+     0     0   10.17373    0  411   16.41504   10.17373  38.0%     -    1s
+     0     0   10.18388    0  366   16.41504   10.18388  38.0%     -    1s
+     0     0   10.65747    0  419   16.41504   10.65747  35.1%     -    1s
+     0     0   10.71316    0  465   16.41504   10.71316  34.7%     -    1s
+     0     0   10.71519    0  453   16.41504   10.71519  34.7%     -    1s
+     0     0   10.96910    0  460   16.41504   10.96910  33.2%     -    1s
+     0     0   10.97588    0  460   16.41504   10.97588  33.1%     -    1s
+     0     0   10.97769    0  456   16.41504   10.97769  33.1%     -    1s
+     0     2   11.30669    0  456   16.41504   11.30669  31.1%     -    2s
+
+Cutting planes:
+  Gomory: 2
+  Zero half: 25
+
+Explored 71 nodes (16888 simplex iterations) in 3.51 seconds (5.13 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.415 19.8301 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.641503749928e+01, best bound 1.641503749928e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [0, 0, 0, 0, 0, 8, 0, 15, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [0, 0, 0, 0, 0, 2, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+Round 3 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0]
+Round 4 input cells : [0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 output cells: [0, 0, 0, 6, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+Final state cells     : [0, 0, 0, 0, 0, 8, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.415037499278846
+
+======================================================================
+GIFT-64: Rounds = 5, c = 7
+c = 7
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9584 columns and 65056 nonzeros
+Model fingerprint: 0x6cde98cf
+Variable types: 0 continuous, 9584 integer (9584 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2128 columns
+Presolve time: 0.08s
+Presolved: 722 rows, 7456 columns, 34336 nonzeros
+Variable types: 0 continuous, 7456 integer (7456 binary)
+Found heuristic solution: objective 19.8300750
+
+Root relaxation: objective 3.932485e+00, 791 iterations, 0.06 seconds (0.08 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.93249    0  524   19.83007    3.93249  80.2%     -    0s
+     0     0    4.78276    0  161   19.83007    4.78276  75.9%     -    0s
+     0     0    9.65778    0  432   19.83007    9.65778  51.3%     -    0s
+     0     0   10.08934    0  146   19.83007   10.08934  49.1%     -    0s
+     0     0   10.15973    0  384   19.83007   10.15973  48.8%     -    0s
+     0     0   10.16831    0  424   19.83007   10.16831  48.7%     -    0s
+     0     0   10.48418    0  454   19.83007   10.48418  47.1%     -    1s
+     0     0   10.71797    0  431   19.83007   10.71797  46.0%     -    1s
+     0     0   10.74012    0  439   19.83007   10.74012  45.8%     -    1s
+     0     0   10.98000    0  466   19.83007   10.98000  44.6%     -    1s
+     0     0   10.98577    0  465   19.83007   10.98577  44.6%     -    1s
+     0     2   11.30343    0  465   19.83007   11.30343  43.0%     -    1s
+*    6     6               2      18.8300750   11.96871  36.4%   600    2s
+*   15    12               5      16.4150375   13.16631  19.8%   558    2s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 17
+
+Explored 61 nodes (18664 simplex iterations) in 3.03 seconds (6.28 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 3: 16.415 18.8301 19.8301 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.641503749928e+01, best bound 1.641503749928e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [11, 0, 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.415037499278846
+
+======================================================================
+GIFT-64: Rounds = 5, c = 8
+c = 8
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9616 columns and 65456 nonzeros
+Model fingerprint: 0x3d625213
+Variable types: 0 continuous, 9616 integer (9616 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2272 columns
+Presolve time: 0.04s
+Presolved: 722 rows, 7344 columns, 33792 nonzeros
+Variable types: 0 continuous, 7344 integer (7344 binary)
+Found heuristic solution: objective 19.2451125
+
+Root relaxation: objective 4.040138e+00, 813 iterations, 0.04 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04014    0  468   19.24511    4.04014  79.0%     -    0s
+     0     0    7.00397    0  484   19.24511    7.00397  63.6%     -    0s
+     0     0   11.08216    0  236   19.24511   11.08216  42.4%     -    0s
+     0     0   11.35599    0  292   19.24511   11.35599  41.0%     -    0s
+     0     0   11.83746    0  434   19.24511   11.83746  38.5%     -    0s
+     0     0   11.85094    0  435   19.24511   11.85094  38.4%     -    0s
+     0     0   11.85526    0  426   19.24511   11.85526  38.4%     -    0s
+     0     0   11.85806    0  425   19.24511   11.85806  38.4%     -    0s
+     0     2   12.26324    0  425   19.24511   12.26324  36.3%     -    0s
+*    6     6               2      16.8300750   12.42603  26.2%   418    1s
+
+Cutting planes:
+  MIR: 2
+  Zero half: 11
+
+Explored 150 nodes (22127 simplex iterations) in 2.80 seconds (4.27 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.8301 19.2451 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [9, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 9
+c = 9
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9504 columns and 64624 nonzeros
+Model fingerprint: 0xde96642d
+Variable types: 0 continuous, 9504 integer (9504 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2048 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7456 columns, 34320 nonzeros
+Variable types: 0 continuous, 7456 integer (7456 binary)
+Found heuristic solution: objective 18.4150375
+
+Root relaxation: objective 3.835379e+00, 812 iterations, 0.04 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.83538    0  304   18.41504    3.83538  79.2%     -    0s
+H    0     0                      16.4150375    3.83538  76.6%     -    0s
+     0     0    5.85594    0  507   16.41504    5.85594  64.3%     -    0s
+     0     0    9.52575    0  502   16.41504    9.52575  42.0%     -    0s
+     0     0   10.31234    0  521   16.41504   10.31234  37.2%     -    0s
+     0     0   10.52698    0  471   16.41504   10.52698  35.9%     -    0s
+     0     0   10.58036    0  499   16.41504   10.58036  35.5%     -    1s
+     0     0   10.58208    0  491   16.41504   10.58208  35.5%     -    1s
+     0     0   10.82313    0  496   16.41504   10.82313  34.1%     -    1s
+     0     0   10.86081    0  504   16.41504   10.86081  33.8%     -    1s
+     0     0   10.86146    0  502   16.41504   10.86146  33.8%     -    1s
+     0     2   11.07790    0  501   16.41504   11.07790  32.5%     -    1s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 14
+
+Explored 47 nodes (19838 simplex iterations) in 3.36 seconds (6.09 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.415 18.415 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.641503749928e+01, best bound 1.641503749928e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [0, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [0, 8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8]
+Round 3 input cells : [0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0]
+Round 4 output cells: [0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0]
+Final state cells     : [0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0, 8, 0, 0, 0]
+round-0 a=0,b!=0 cells: [3]
+*** OPTIMUM USES ZERO-OFFSET ACTIVE TRANSITION(S) ***
+Objective weight      : 16.415037499278846
+
+======================================================================
+GIFT-64: Rounds = 5, c = 10
+c = 10
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9728 columns and 66032 nonzeros
+Model fingerprint: 0xca98811b
+Variable types: 0 continuous, 9728 integer (9728 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2288 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7440 columns, 34240 nonzeros
+Variable types: 0 continuous, 7440 integer (7440 binary)
+Found heuristic solution: objective 28.4150375
+
+Root relaxation: objective 4.380944e+00, 951 iterations, 0.05 seconds (0.11 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.38094    0  524   28.41504    4.38094  84.6%     -    0s
+H    0     0                      20.4150375    4.38094  78.5%     -    0s
+     0     0    6.25251    0  545   20.41504    6.25251  69.4%     -    0s
+     0     0   10.36073    0  431   20.41504   10.36073  49.2%     -    0s
+     0     0   10.55972    0  457   20.41504   10.55972  48.3%     -    0s
+     0     0   11.10244    0  507   20.41504   11.10244  45.6%     -    1s
+     0     0   11.18647    0  501   20.41504   11.18647  45.2%     -    1s
+     0     0   11.19130    0  506   20.41504   11.19130  45.2%     -    1s
+     0     0   11.19130    0  508   20.41504   11.19130  45.2%     -    1s
+     0     0   11.41065    0  494   20.41504   11.41065  44.1%     -    1s
+H    0     0                      17.8300750   11.41065  36.0%     -    1s
+     0     0   11.44319    0  504   17.83007   11.44319  35.8%     -    1s
+     0     0   11.44979    0  528   17.83007   11.44979  35.8%     -    1s
+     0     0   11.45091    0  524   17.83007   11.45091  35.8%     -    1s
+     0     2   11.72789    0  524   17.83007   11.72789  34.2%     -    1s
+    86     9   15.08781   37  363   17.83007   11.94133  33.0%   243    5s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 21
+
+Explored 117 nodes (29047 simplex iterations) in 5.43 seconds (8.98 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 3: 17.8301 20.415 28.415 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.783007499856e+01, best bound 1.783007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 3 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]
+Round 4 input cells : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+Round 4 output cells: [3, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 6, 0, 0, 0, 0]
+Final state cells     : [0, 1, 0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 1, 2, 2, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 17.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 11
+c = 11
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9536 columns and 64864 nonzeros
+Model fingerprint: 0x39d6be0b
+Variable types: 0 continuous, 9536 integer (9536 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2176 columns
+Presolve time: 0.09s
+Presolved: 722 rows, 7360 columns, 33904 nonzeros
+Variable types: 0 continuous, 7360 integer (7360 binary)
+Found heuristic solution: objective 20.2451125
+
+Root relaxation: objective 4.040138e+00, 823 iterations, 0.07 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04014    0  456   20.24511    4.04014  80.0%     -    0s
+     0     0    5.09173    0  436   20.24511    5.09173  74.8%     -    0s
+     0     0    9.98337    0  471   20.24511    9.98337  50.7%     -    0s
+     0     0   10.36791    0  361   20.24511   10.36791  48.8%     -    0s
+     0     0   10.38114    0  337   20.24511   10.38114  48.7%     -    0s
+     0     0   10.90867    0  413   20.24511   10.90867  46.1%     -    1s
+     0     0   10.93080    0  464   20.24511   10.93080  46.0%     -    1s
+     0     0   11.15315    0  425   20.24511   11.15315  44.9%     -    1s
+     0     0   11.15486    0  422   20.24511   11.15486  44.9%     -    1s
+     0     0   11.15549    0  422   20.24511   11.15549  44.9%     -    1s
+     0     2   11.49620    0  422   20.24511   11.49620  43.2%     -    1s
+*    6     6               2      19.6601500   12.42421  36.8%   677    2s
+*   14    10               4      19.2451125   12.42421  35.4%   503    2s
+*   19    11               6      16.8300750   12.42421  26.2%   426    2s
+
+Cutting planes:
+  Gomory: 2
+  Zero half: 14
+
+Explored 131 nodes (22953 simplex iterations) in 3.83 seconds (6.22 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 4: 16.8301 19.2451 19.6601 20.2451 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [4, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 12
+c = 12
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9728 columns and 66208 nonzeros
+Model fingerprint: 0x1cf92ef9
+Variable types: 0 continuous, 9728 integer (9728 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2368 columns
+Presolve time: 0.08s
+Presolved: 722 rows, 7360 columns, 33904 nonzeros
+Variable types: 0 continuous, 7360 integer (7360 binary)
+Found heuristic solution: objective 28.4150375
+
+Root relaxation: objective 4.380944e+00, 948 iterations, 0.09 seconds (0.12 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.38094    0  524   28.41504    4.38094  84.6%     -    0s
+H    0     0                      21.8300750    4.38094  79.9%     -    0s
+H    0     0                      20.4150375    4.38094  78.5%     -    0s
+     0     0    6.27674    0  466   20.41504    6.27674  69.3%     -    0s
+     0     0   10.36753    0  485   20.41504   10.36753  49.2%     -    1s
+     0     0   10.55972    0  454   20.41504   10.55972  48.3%     -    1s
+     0     0   11.00083    0  491   20.41504   11.00083  46.1%     -    1s
+     0     0   11.17305    0  493   20.41504   11.17305  45.3%     -    1s
+     0     0   11.18979    0  486   20.41504   11.18979  45.2%     -    1s
+     0     0   11.19579    0  491   20.41504   11.19579  45.2%     -    1s
+     0     0   11.19630    0  492   20.41504   11.19630  45.2%     -    1s
+     0     0   11.33324    0  460   20.41504   11.33324  44.5%     -    1s
+H    0     0                      18.8300750   11.33324  39.8%     -    2s
+H    0     0                      17.8300750   11.33324  36.4%     -    2s
+     0     0   11.42807    0  497   17.83007   11.42807  35.9%     -    2s
+     0     0   11.42936    0  524   17.83007   11.42936  35.9%     -    2s
+     0     0   11.42947    0  524   17.83007   11.42947  35.9%     -    2s
+     0     2   11.72547    0  524   17.83007   11.72547  34.2%     -    2s
+    80    13   13.82360   43  347   17.83007   11.72547  34.2%   219    5s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 17
+
+Explored 193 nodes (33821 simplex iterations) in 6.40 seconds (9.10 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 5: 17.8301 18.8301 20.415 ... 28.415
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.783007499856e+01, best bound 1.783007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 3 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]
+Round 4 input cells : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+Round 4 output cells: [3, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0, 6, 0, 0, 0, 0]
+Final state cells     : [0, 1, 0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 1, 2, 2, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 17.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 13
+c = 13
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9552 columns and 64784 nonzeros
+Model fingerprint: 0x2fd4adbf
+Variable types: 0 continuous, 9552 integer (9552 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2144 columns
+Presolve time: 0.09s
+Presolved: 722 rows, 7408 columns, 34128 nonzeros
+Variable types: 0 continuous, 7408 integer (7408 binary)
+Found heuristic solution: objective 18.8300750
+
+Root relaxation: objective 4.045725e+00, 977 iterations, 0.09 seconds (0.12 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04572    0  566   18.83007    4.04572  78.5%     -    0s
+     0     0    4.31792    0  506   18.83007    4.31792  77.1%     -    0s
+     0     0    9.58956    0  468   18.83007    9.58956  49.1%     -    1s
+     0     0   10.18372    0  478   18.83007   10.18372  45.9%     -    1s
+     0     0   10.19678    0  497   18.83007   10.19678  45.8%     -    1s
+     0     0   10.47354    0  456   18.83007   10.47354  44.4%     -    1s
+     0     0   10.51512    0  478   18.83007   10.51512  44.2%     -    1s
+     0     0   10.51549    0  476   18.83007   10.51549  44.2%     -    1s
+     0     2   10.95036    0  476   18.83007   10.95036  41.8%     -    1s
+*   23    14               8      17.4150375   11.20189  35.7%   320    2s
+*   55    12              21      17.0000000   11.20189  34.1%   260    3s
+
+Cutting planes:
+  MIR: 1
+  Zero half: 10
+
+Explored 83 nodes (21488 simplex iterations) in 3.94 seconds (5.26 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 3: 17 17.415 18.8301 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [8, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [2, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]
+Round 3 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0]
+Round 4 input cells : [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0]
+Round 4 output cells: [0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0]
+Final state cells     : [0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 4, 0, 0, 4]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 17.0
+
+======================================================================
+GIFT-64: Rounds = 5, c = 14
+c = 14
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9632 columns and 65456 nonzeros
+Model fingerprint: 0x1d34cce6
+Variable types: 0 continuous, 9632 integer (9632 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2192 columns
+Presolve time: 0.05s
+Presolved: 722 rows, 7440 columns, 34128 nonzeros
+Variable types: 0 continuous, 7440 integer (7440 binary)
+Found heuristic solution: objective 19.8300750
+
+Root relaxation: objective 4.184309e+00, 891 iterations, 0.05 seconds (0.10 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.18431    0  368   19.83007    4.18431  78.9%     -    0s
+     0     0    6.52750    0  554   19.83007    6.52750  67.1%     -    0s
+     0     0   10.17295    0  445   19.83007   10.17295  48.7%     -    0s
+     0     0   10.78561    0  397   19.83007   10.78561  45.6%     -    0s
+     0     0   11.16772    0  503   19.83007   11.16772  43.7%     -    0s
+     0     0   11.39964    0  500   19.83007   11.39964  42.5%     -    0s
+H    0     0                      16.8300750   11.39964  32.3%     -    0s
+     0     0   11.40954    0  514   16.83007   11.40954  32.2%     -    0s
+     0     0   11.41052    0  514   16.83007   11.41052  32.2%     -    0s
+     0     2   11.65955    0  514   16.83007   11.65955  30.7%     -    1s
+
+Cutting planes:
+  Gomory: 1
+  MIR: 2
+  Zero half: 15
+
+Explored 87 nodes (23645 simplex iterations) in 3.30 seconds (6.41 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 2: 16.8301 19.8301 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]
+Final state cells     : [0, 0, 0, 0, 4, 0, 0, 4, 0, 0, 0, 2, 1, 0, 0, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688
+
+======================================================================
+GIFT-64: Rounds = 5, c = 15
+c = 15
+Gurobi Optimizer version 11.0.0 build v11.0.0rc2 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: Intel(R) Xeon(R) Gold 6326 CPU @ 2.90GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 32 physical cores, 64 logical processors, using up to 2 threads
+
+Optimize a model with 1202 rows, 9616 columns and 65408 nonzeros
+Model fingerprint: 0x9e81eb61
+Variable types: 0 continuous, 9616 integer (9616 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 4e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 480 rows and 2240 columns
+Presolve time: 0.04s
+Presolved: 722 rows, 7376 columns, 34032 nonzeros
+Variable types: 0 continuous, 7376 integer (7376 binary)
+Found heuristic solution: objective 32.6601500
+
+Root relaxation: objective 4.040138e+00, 844 iterations, 0.04 seconds (0.09 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    4.04014    0  524   32.66015    4.04014  87.6%     -    0s
+H    0     0                      30.6601500    4.04014  86.8%     -    0s
+H    0     0                      20.2451125    4.04014  80.0%     -    0s
+     0     0    4.91800    0  502   20.24511    4.91800  75.7%     -    0s
+     0     0    9.82354    0  440   20.24511    9.82354  51.5%     -    0s
+     0     0   10.33165    0  392   20.24511   10.33165  49.0%     -    0s
+     0     0   10.34539    0  399   20.24511   10.34539  48.9%     -    0s
+     0     0   10.88251    0  504   20.24511   10.88251  46.2%     -    0s
+     0     0   10.89033    0  505   20.24511   10.89033  46.2%     -    0s
+     0     0   11.18266    0  505   20.24511   11.18266  44.8%     -    1s
+     0     0   11.18735    0  508   20.24511   11.18735  44.7%     -    1s
+     0     0   11.18993    0  502   20.24511   11.18993  44.7%     -    1s
+     0     2   11.50212    0  502   20.24511   11.50212  43.2%     -    1s
+*    6     6               2      19.6601500   11.75726  40.2%   619    1s
+*   15    11               5      16.8300750   11.76380  30.1%   365    1s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 13
+
+Explored 107 nodes (26693 simplex iterations) in 3.60 seconds (6.70 work units)
+Thread count was 2 (of 64 available processors)
+
+Solution count 5: 16.8301 19.6601 20.2451 ... 32.6601
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+=== Trail summary ===
+Round 0 input cells : [14, 0, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 0 output cells: [8, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 input cells : [10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 1 output cells: [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 2 input cells : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Round 2 output cells: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]
+Round 3 input cells : [0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 3 output cells: [0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Round 4 input cells : [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]
+Round 4 output cells: [8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]
+Final state cells     : [8, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 2, 0, 0, 0, 0]
+round-0 a=0,b!=0 cells: []
+Objective weight      : 16.830074998557688

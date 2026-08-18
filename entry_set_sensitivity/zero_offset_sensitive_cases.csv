@@ -1,0 +1,11 @@
+sbox,poly,c_hex,c_dec,M_restricted_a_nonzero_b_nonzero,restricted_max_pairs,M_zero_offset_b_nonzero,zero_offset_max_pairs,M_full_active_all_a_b_nonzero,full_active_max_pairs,relation_zero_offset_vs_restricted,zero_offset_attains_full_active_max,full_active_max_only_at_zero_offset,M_full_all_a_all_b,full_max_pairs
+RECTANGLE,0x13,5,5,4,"(4,7);(6,4);(6,A);(6,F);(8,D);(9,6);(A,5)",5,"(0,8)",5,"(0,8)",STRICTLY_HIGHER,YES,YES,5,"(0,8)"
+RECTANGLE,0x13,B,11,4,"(2,5);(7,D);(A,7);(C,6);(F,4);(F,A);(F,F)",5,"(0,8)",5,"(0,8)",STRICTLY_HIGHER,YES,YES,5,"(0,8)"
+RECTANGLE,0x19,2,2,5,"(1,3)",6,"(0,D)",6,"(0,D)",STRICTLY_HIGHER,YES,YES,6,"(0,D)"
+RECTANGLE,0x19,3,3,3,"(1,A);(2,1);(2,A);(6,1);(6,B);(7,C);(8,8);(9,6);(A,1);(B,8);(B,F);(C,4);(C,7);(D,1)",4,"(0,9)",4,"(0,9)",STRICTLY_HIGHER,YES,YES,4,"(0,9)"
+RECTANGLE,0x19,5,5,3,"(3,C);(4,C);(5,B);(7,7);(9,3);(A,8);(A,A);(B,6);(B,9);(B,F);(C,D);(E,1);(F,6)",4,"(0,5)",4,"(0,5)",STRICTLY_HIGHER,YES,YES,4,"(0,5)"
+RECTANGLE,0x19,8,8,3,"(2,1);(2,B);(4,4);(4,7);(6,1);(7,6);(8,A);(9,1);(9,A);(A,C);(C,1);(E,8);(E,F);(F,8)",4,"(0,9)",4,"(0,9)",STRICTLY_HIGHER,YES,YES,4,"(0,9)"
+RECTANGLE,0x19,C,12,5,"(C,3)",6,"(0,D)",6,"(0,D)",STRICTLY_HIGHER,YES,YES,6,"(0,D)"
+RECTANGLE,0x19,F,15,3,"(1,B);(2,8);(2,A);(3,6);(6,7);(8,C);(A,3);(B,D);(C,1);(D,6);(D,9);(D,F);(E,C)",4,"(0,5)",4,"(0,5)",STRICTLY_HIGHER,YES,YES,4,"(0,5)"
+RECTANGLE,0x1f,2,2,4,"(4,A);(B,B);(D,7);(F,C)",5,"(0,D)",5,"(0,D)",STRICTLY_HIGHER,YES,YES,5,"(0,D)"
+RECTANGLE,0x1f,F,15,4,"(2,A);(8,C);(9,7);(A,B)",5,"(0,D)",5,"(0,D)",STRICTLY_HIGHER,YES,YES,5,"(0,D)"

@@ -1,0 +1,308 @@
+============================================================
+scalar/results/poly_13/gift128_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.830074998558e+00, best bound 3.830074998558e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.830074998558e+00, best bound 3.830074998558e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift128_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift128_r4/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.241503749928e+01, best bound 1.241503749928e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift64_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.830074998558e+00, best bound 3.830074998558e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.830074998558e+00, best bound 3.830074998558e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift64_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift64_r4/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.241503749928e+01, best bound 1.241503749928e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.183007499856e+01, best bound 1.183007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/gift64_r5/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.783007499856e+01, best bound 1.783007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.683007499856e+01, best bound 1.683007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/klein_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.003421571534e+01, best bound 1.003421571534e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.034215715338e+00, best bound 9.034215715338e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/klein_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.703421571534e+01, best bound 1.703421571534e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.709310940439e+01, best bound 1.709310940439e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.000000000000e+00, best bound 4.000000000000e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.678071905113e+00, best bound 3.678071905113e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.999998307944e+00, best bound 7.999998307944e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.356142780493e+00, best bound 7.356142780493e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.415036756728e+00, best bound 8.415036756728e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.415037499279e+00, best bound 8.415037499279e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r4/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.200000000000e+01, best bound 1.200000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.135614381023e+01, best bound 1.135614381023e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.283007499856e+01, best bound 1.283007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.283007499856e+01, best bound 1.283007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r5/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.000000000000e+01, best bound 2.000000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.871228762045e+01, best bound 1.871228762045e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.083007499856e+01, best bound 2.083007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.083007499856e+01, best bound 2.083007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r6/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.400000000000e+01, best bound 2.400000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.335614381023e+01, best bound 2.335614381023e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.483007499856e+01, best bound 2.483007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.483007499856e+01, best bound 2.483007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/present_r7/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.800000000000e+01, best bound 2.800000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.735614381023e+01, best bound 2.735614381023e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.883007499856e+01, best bound 2.883007499856e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.883007499856e+01, best bound 2.883007499856e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/rectangle_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.000000000000e+00, best bound 4.000000000000e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.415037499279e+00, best bound 4.415037499279e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/rectangle_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037499279e+00, best bound 7.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.415037065871e+00, best bound 7.415037065871e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.000000000000e+00, best bound 8.000000000000e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.000000000000e+00, best bound 8.000000000000e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/rectangle_r5/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.500000000000e+01, best bound 1.500000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.441503749928e+01, best bound 1.441503749928e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.500000000000e+01, best bound 1.500000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.441503749928e+01, best bound 1.441503749928e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/skinny64_r2/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.000000000000e+00, best bound 4.000000000000e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.415037499279e+00, best bound 3.415037499279e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.678071905113e+00, best bound 3.678071905113e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.678071905113e+00, best bound 3.678071905113e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/skinny64_r3/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.245112497837e+00, best bound 8.245112497837e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.034215715338e+00, best bound 9.034215715338e+00, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.034215715338e+00, best bound 9.034215715338e+00, gap 0.0000%
+============================================================
+scalar/results/poly_13/skinny64_r4/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+01, best bound 1.600000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.424511249784e+01, best bound 1.424511249784e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.503421571534e+01, best bound 1.503421571534e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.503421571534e+01, best bound 1.503421571534e+01, gap 0.0000%
+============================================================
+scalar/results/poly_13/skinny64_r5/solver_output.txt
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.400000000000e+01, best bound 2.400000000000e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.166014999712e+01, best bound 2.166014999712e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.271228762045e+01, best bound 2.271228762045e+01, gap 0.0000%
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.271228762045e+01, best bound 2.271228762045e+01, gap 0.0000%

@@ -1,0 +1,10 @@
+case,model,rounds,mode,status,sol_count,published_weight,objective_weight,first_layer_weight,later_weight,gain_vs_published,verify,final_state
+table12_tk2_upper8,TK2,8,ordinary_c1,2,1,12.0,12.0,2.0,10.0,0.0,OK,8808080000c80808
+table12_tk2_upper8,TK2,8,cellwise_nontrivial,2,1,12.0,12.0,2.0,10.0,0.0,OK,8808080000c80808
+table12_tk2_upper8,TK2,8,cellwise_all,2,1,12.0,12.0,2.0,10.0,0.0,OK,8808080000c80808
+table12_tk2_lower9,TK2,9,ordinary_c1,2,1,20.0,20.0,2.0,18.0,0.0,OK,100c100d0000100d
+table12_tk2_lower9,TK2,9,cellwise_nontrivial,2,1,20.0,20.0,2.0,18.0,0.0,OK,100c100d0000100d
+table12_tk2_lower9,TK2,9,cellwise_all,2,1,20.0,20.0,2.0,18.0,0.0,OK,100c100d0000100d
+table14_tk3_11,TK3,11,ordinary_c1,2,1,20.0,20.0,8.0,12.0,0.0,OK,2202020000520202
+table14_tk3_11,TK3,11,cellwise_nontrivial,2,2,20.0,19.44925321461676,7.449253214616757,12.000000000000004,0.5507467853832395,OK,2202020000520202
+table14_tk3_11,TK3,11,cellwise_all,2,2,20.0,19.034215715337915,7.034215715337913,12.000000000000002,0.9657842846620852,OK,2202020000520202

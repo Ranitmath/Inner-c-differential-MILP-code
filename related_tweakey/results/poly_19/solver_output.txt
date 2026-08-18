@@ -1,0 +1,151 @@
+SKINNY-64 related-tweakey inner-c MILP
+Included explicit SKINNY-64 trails: Table 12 TK2 upper/lower and Table 14 TK3.
+First layer: inner-cDDT allowed depending on mode. Later rounds: ordinary DDT.
+The same published X/Y support and round-tweakey differences are fixed.
+
+
+==========================================================================================
+Case: table12_tk2_upper8
+LGS Table 12, SKINNY-64-128 TK2, 8-round upper trail, p=2^-12
+Mode: ordinary_c1
+==========================================================================================
+Set parameter Username
+Academic license - for non-commercial use only - expires 2027-07-04
+weight       : 12.000000000000
+probability  : 2^(-12.000000000000)
+published    : 2^(-12.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 10.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=1, a=1, b=8, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table12_tk2_upper8
+LGS Table 12, SKINNY-64-128 TK2, 8-round upper trail, p=2^-12
+Mode: cellwise_nontrivial
+==========================================================================================
+weight       : 12.000000000000
+probability  : 2^(-12.000000000000)
+published    : 2^(-12.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 10.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=4, a=9, b=a, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table12_tk2_upper8
+LGS Table 12, SKINNY-64-128 TK2, 8-round upper trail, p=2^-12
+Mode: cellwise_all
+==========================================================================================
+weight       : 12.000000000000
+probability  : 2^(-12.000000000000)
+published    : 2^(-12.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 10.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=1, a=1, b=8, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table12_tk2_lower9
+LGS Table 12, SKINNY-64-128 TK2, 9-round lower trail, q=2^-20
+Mode: ordinary_c1
+==========================================================================================
+weight       : 20.000000000000
+probability  : 2^(-20.000000000000)
+published    : 2^(-20.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 18.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=1, a=2, b=3, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table12_tk2_lower9
+LGS Table 12, SKINNY-64-128 TK2, 9-round lower trail, q=2^-20
+Mode: cellwise_nontrivial
+==========================================================================================
+weight       : 20.000000000000
+probability  : 2^(-20.000000000000)
+published    : 2^(-20.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 18.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=c, a=4, b=3, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table12_tk2_lower9
+LGS Table 12, SKINNY-64-128 TK2, 9-round lower trail, q=2^-20
+Mode: cellwise_all
+==========================================================================================
+weight       : 20.000000000000
+probability  : 2^(-20.000000000000)
+published    : 2^(-20.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 2.000000000000 + 18.000000000000
+verify       : OK
+first-round transitions:
+  cell 15: c=c, a=4, b=3, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table14_tk3_11
+LGS Table 14, SKINNY-64-192 TK3, 11-round trail, p=2^-20
+Mode: ordinary_c1
+==========================================================================================
+weight       : 20.000000000000
+probability  : 2^(-20.000000000000)
+published    : 2^(-20.000000000000)
+gain         : 0.000000000000 bits
+first/later  : 8.000000000000 + 12.000000000000
+verify       : OK
+first-round transitions:
+  cell  1: c=1, a=8, b=5, cnt=4, w=2.000000000000
+  cell  4: c=1, a=1, b=b, cnt=4, w=2.000000000000
+  cell 11: c=1, a=1, b=b, cnt=4, w=2.000000000000
+  cell 14: c=1, a=1, b=b, cnt=4, w=2.000000000000
+
+==========================================================================================
+Case: table14_tk3_11
+LGS Table 14, SKINNY-64-192 TK3, 11-round trail, p=2^-20
+Mode: cellwise_nontrivial
+==========================================================================================
+weight       : 19.449253214617
+probability  : 2^(-19.449253214617)
+published    : 2^(-20.000000000000)
+gain         : 0.550746785383 bits
+first/later  : 7.449253214617 + 12.000000000000
+verify       : OK
+first-round transitions:
+  cell  1: c=a, a=8, b=5, cnt=3, w=2.415037499279
+  cell  4: c=2, a=e, b=b, cnt=5, w=1.678071905113
+  cell 11: c=c, a=7, b=b, cnt=5, w=1.678071905113
+  cell 14: c=c, a=7, b=b, cnt=5, w=1.678071905113
+
+==========================================================================================
+Case: table14_tk3_11
+LGS Table 14, SKINNY-64-192 TK3, 11-round trail, p=2^-20
+Mode: cellwise_all
+==========================================================================================
+weight       : 19.034215715338
+probability  : 2^(-19.034215715338)
+published    : 2^(-20.000000000000)
+gain         : 0.965784284662 bits
+first/later  : 7.034215715338 + 12.000000000000
+verify       : OK
+first-round transitions:
+  cell  1: c=1, a=2, b=5, cnt=4, w=2.000000000000
+  cell  4: c=2, a=e, b=b, cnt=5, w=1.678071905113
+  cell 11: c=c, a=7, b=b, cnt=5, w=1.678071905113
+  cell 14: c=2, a=e, b=b, cnt=5, w=1.678071905113
+
+==========================================================================================
+Summary
+==========================================================================================
+table12_tk2_upper8: published=12.000000000000, best=12.000000000000, mode=ordinary_c1, gain=0.000000000000, verify=OK
+table12_tk2_lower9: published=20.000000000000, best=20.000000000000, mode=ordinary_c1, gain=0.000000000000, verify=OK
+table14_tk3_11: published=20.000000000000, best=19.034215715338, mode=cellwise_all, gain=0.965784284662, verify=OK
+CSV written  : trail_summary.csv
+Trails written: trails.txt
