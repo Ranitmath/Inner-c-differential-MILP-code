@@ -24,6 +24,8 @@ transition.
   used in the experiments.
 - `related_tweakey/` — fixed-support SKINNY-64 related-tweakey MILP experiments
   and independent verification.
+- `extended_4round/` — exact projected-boundary 4-round Midori-64 and KLEIN
+  models, all-polynomial drivers, saved summaries, and summary checks.
 - `paper_tables/` — compact CSV summaries corresponding to the numerical results
   reported in the manuscript.
 
@@ -94,6 +96,24 @@ python3 verify_related_tweakey_results.py
 
 The saved verification summary contains all nine combinations of three
 polynomials and three related-tweakey cases; all nine saved best trails verify.
+
+## Exact 4-round Midori-64 and KLEIN extensions
+
+The diffusion-heavy 4-round extensions use exact boundary projection, redundant
+branch-number strengthening, proved partial-round lower bounds, projected-profile
+grouping, and exact XOR encodings.  See `extended_4round/README.md` for the
+mathematical reductions and reproduction commands.
+
+The completed all-polynomial sweeps contain 45 `(polynomial,c)` cases per cipher.
+The final global 4-round minima are:
+
+- Midori-64: `29.10264714601374` (ordinary `c=1` weight `32`).
+- KLEIN: `30.67807190511264`, attained for polynomial `0x1f` at
+  `c in {0x2,0xf}` (ordinary `c=1` weight `31`).
+
+Both sweeps were certified OPTIMAL for all 45 cases.  Run
+`extended_4round/verify_4round_summaries.py` after placing the final KLEIN
+45-row summary in `extended_4round/results/klein4_allpoly_summary.csv`.
 
 ## Interpretation of saved weights
 

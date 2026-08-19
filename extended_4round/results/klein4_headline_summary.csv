@@ -1,0 +1,5 @@
+cipher,rounds,scope,polynomial,best_c,best_weight,ordinary_c1_weight,certification
+KLEIN,4,per-polynomial,0x13,0x1,31.0,31.0,15/15 OPTIMAL
+KLEIN,4,per-polynomial,0x19,0x1,31.0,31.0,15/15 OPTIMAL
+KLEIN,4,per-polynomial,0x1f,"0x2;0xf",30.67807190511264,31.0,15/15 OPTIMAL
+KLEIN,4,global,"0x13;0x19;0x1f","0x1f:{0x2;0xf}",30.67807190511264,,45/45 OPTIMAL
