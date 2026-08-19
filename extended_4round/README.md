@@ -20,7 +20,7 @@ S-box layer, the unconstrained output difference is projected by using
 The final invertible linear layer is omitted because its output is otherwise
 unconstrained.  The implementation additionally uses redundant branch-number
 inequalities (4 for Midori-64 MixColumn and 5 for the KLEIN byte diffusion),
-previously proved 2- and 3-round minima as Matsui-style lower bounds, and groups
+previously certified 2- and 3-round minima as Matsui-style lower bounds, and groups
 identical projected first-layer profiles across `(polynomial,c)` pairs.
 
 Two exact XOR encodings are available.  `chain` uses pairwise XOR relations;
@@ -68,14 +68,15 @@ each cipher.
   `0x1f` at `c in {0x2,0xf}`.  For `0x13` and `0x19`, the minimum is the ordinary
   `c=1` value `31`.
 
-`results/midori4_allpoly_summary.csv` contains the complete Midori 45-row
-summary.  The KLEIN master run ended with 41 rows because the last two projected
-profiles were solved independently in parallel; use `merge_klein_final_summary.py`
-to combine the master summary and the two final solver logs into the complete
-45-row CSV.
-
+`results/midori4_allpoly_summary.csv` and
+`results/klein4_allpoly_summary.csv` contain the complete 45-row final summaries.
 `verify_4round_summaries.py` checks row counts, uniqueness, solver status, and
-reports the per-polynomial and global minima from the two final summary files.
+reports the per-polynomial and global minima from these files.
+
+For archival provenance, `merge_klein_final_summary.py` can reconstruct the
+included KLEIN summary from the sequential-master summary and the two independently
+solved projected-profile logs when those raw files are available.  This merge step
+is not required to verify the final CSV included in the repository.
 
 For reported values, use the reconstructed count weight rather than insignificant
 floating-point differences in the raw MILP objective.

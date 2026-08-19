@@ -100,8 +100,8 @@ polynomials and three related-tweakey cases; all nine saved best trails verify.
 ## Exact 4-round Midori-64 and KLEIN extensions
 
 The diffusion-heavy 4-round extensions use exact boundary projection, redundant
-branch-number strengthening, proved partial-round lower bounds, projected-profile
-grouping, and exact XOR encodings.  See `extended_4round/README.md` for the
+branch-number strengthening, certified partial-round lower bounds,
+projected-profile grouping, and exact XOR encodings.  See `extended_4round/README.md` for the
 mathematical reductions and reproduction commands.
 
 The completed all-polynomial sweeps contain 45 `(polynomial,c)` cases per cipher.
@@ -111,13 +111,15 @@ The final global 4-round minima are:
 - KLEIN: `30.67807190511264`, attained for polynomial `0x1f` at
   `c in {0x2,0xf}` (ordinary `c=1` weight `31`).
 
-Both sweeps were certified OPTIMAL for all 45 cases.  Run
-`extended_4round/verify_4round_summaries.py` after placing the final KLEIN
-45-row summary in `extended_4round/results/klein4_allpoly_summary.csv`.
+Both sweeps were certified OPTIMAL for all 45 cases.  The complete final
+summaries are included in `extended_4round/results/`; run
+`extended_4round/verify_4round_summaries.py` to check their row counts,
+uniqueness, solver status, and reported minima.
 
 ## Interpretation of saved weights
 
 The MILP objective uses logarithmic transition weights.  Reported trail
 probabilities in the verification summaries are reconstructed independently from
-integer IDDT/DDT multiplicities.  The saved solver logs are retained so that the
-solver status, objective, bound, and printed gap can be inspected directly.
+integer IDDT/DDT multiplicities.  Where raw solver output is included, it is
+retained so that the solver status, objective, bound, and printed gap can be
+inspected directly.
