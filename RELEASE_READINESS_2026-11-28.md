@@ -1,6 +1,6 @@
 # Reproducibility release checklist — Stănică revision (28 November 2026)
 
-**Status: reviewed 149-file evidence supplement committed and confirmed on the private GitHub review branch; public release pending.** The original manuscript and repository `main` branch remain unchanged. Git commit `14675ad893b801a64ec07346f51348bc3b0e596a` contains the supplemental evidence; the review branch's README was subsequently updated for navigation.
+**Status as of 28 November 2026: public and merged into `main`.** The evidence supplement was committed as `14675ad893b801a64ec07346f51348bc3b0e596a` and is incorporated in the public default branch of `https://github.com/Ranitmath/Inner-c-differential-MILP-code`. This document is a provenance record, not an instruction to upload the old ZIP again. A separate submission-audit branch proposes independent bootstrap replay and documentation precision changes. The revised manuscript is a separate author-controlled LaTeX file, not stored in this repository.
 
 ## Recovered and checked from the authors' archives
 
@@ -21,12 +21,12 @@ The complete local release candidate `InnerC_Repository_Additions_COMPLETE_EVIDE
 
 The package retains the original code/CSV files byte-for-byte. Redactions in the other original solver-log copies remove only machine paths and license identifiers; the release provenance file records source and public hashes.
 
-## Remaining pre-publication actions
+## Final scientific and editorial caveats (not publication blockers for the repository URL)
 
-1. **Completed 28 November 2026:** the 149 supplemental files were committed and pushed to this review branch. A fresh remote tree check confirmed the original GIFT/SKINNY raw data and 48 uploaded Gurobi log files. The author executed `python3 verify_additions.py` successfully before committing. A fresh-clone verification after the push is still recommended before a publication release.
+1. **Completed:** the 149 supplemental files were uploaded, verified, merged into `main`, and the repository made public. The reported local `python3 verify_additions.py` check passed; this check verifies archived hashes and results but does not rerun complete Gurobi searches or the original 64-million-pair simulations.
 2. Recover the precise October 29 two-seed provenance, or explain transparently in the release README that the original batch RNG seeds were not retained.
-3. If claiming exact reproduction of confidence intervals, include the underlying bootstrap implementation/seed or mark the reported interval as exploratory. The raw key-level counts are available to compute a new reproducible bootstrap.
-4. Review privacy/licensing, then publish or provide journal-authorized external access after coauthor approval; currently the main repository is private.
-5. **Only after the GitHub evidence is actually uploaded and externally accessible**, insert its verified URL into `DMSrepo` and the paper's Data and code availability statement.
+3. A **new** deterministic independent percentile bootstrap in `verification/reproduce_event_statistics.py` recomputes approximate confidence intervals and exact GIFT one-hit thresholds from archived key-level CSVs. Original historical bootstrap script/seed not recovered; do not mislabel the new script as the original.
+4. Public access is confirmed. Coauthors should still review the public research records and decide which explicit software/data license, if any, to adopt; the repository currently has no root `LICENSE` file.
+5. **Completed in the manuscript candidate:** `DMSrepo` now points to the public canonical repository URL and the data-availability wording is present tense. Amend Appendix H / the SKINNY discussion to disclose missing historical seeds before submission; preserve Professor Stănică's LaTeX comments.
 
 No mathematical content or manuscript formatting has been altered.
