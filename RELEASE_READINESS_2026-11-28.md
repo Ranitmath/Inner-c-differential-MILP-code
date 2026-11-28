@@ -1,33 +1,35 @@
 # Reproducibility release checklist — Stănică revision (28 November 2026)
 
-This branch is a **pre-submission staging branch**, not the public data-release version.
+**Status: staging only; not submission-ready.** The manuscript and repository `main` branch are unchanged.
 
-## Already in the default branch
-- Scalar inner-c MILP models and verification records
-- Entry-offset sensitivity and local spectra
-- Midori-64/KLEIN four-round programs and numerical summaries
-- Fixed-support SKINNY related-tweakey models
+## Evidence located and independently checked
 
-## Recovered from authors' original computation archives; not yet uploaded here
-- Full GL(4,2) 20,160-map enumeration, C++ and independent Python verifier
-- The 44 zero-gap Gurobi projected-profile logs (22 per 4R cipher)
-- Four GIFT-64 keyed-event CSV batches, 64 million pairs/relation, reproducing 426 XOR and 706 inner-c five-round output events
-- GIFT-64 representative multiplier proof logs and saved reference trails
-- Related-TK3 SKINNY-64 schedule-coupled source/witnesses and 32-million-pair event CSV, reproducing 468 / 229 / 171 for three separately selected events
+The author-supplied `INNERC_FINAL_REVIEW_AND_REPRODUCIBILITY_2026-11-09(1).zip` has 276 archive members. Its SHA-256 manifest passes and its complete `verification/RUN_OFFLINE_CHECKS.sh` passes (GIFT/GL4, SKINNY related-tweakey, Midori/KLEIN Gurobi snapshot). The NOV 9 file should not be uploaded wholesale: it contains an old manuscript and historical research status text.
 
-The original files have been assembled into a local supplemental archive with a SHA-256 provenance index, an offline verification script, and a second privacy-screened release candidate. The supplemental archive must be copied into this branch and reviewed before release.
+The **140-file upload candidate** `InnerC_Repository_Additions_UPDATED_2026-11-28.zip`, produced and checked in the authors' ChatGPT workspace, contains 133 SHA-256-tracked evidence files:
+- 20,160 GL(4,2) matrix enumeration, 43 distinct multiplier matrices, 773 better GIFT two-round matrix choices
+- 44 original Midori-64/KLEIN Gurobi zero-gap profile logs
+- GIFT-64 four original keyed-event batches (64 million pairs per relation), reproducing 426 XOR and 706 inner-c five-round events
+- **Original GIFT-64 C++ keyed-event generator and independent encryption test recovered from the 9 November archive**, compiled and smoke-tested
+- SKINNY-64 *related-tweakey* schedule-coupled witness and ciphertext-event records reproducing 468, 229 and 171 for three independently selected events
+- Provenance manifest, privacy screening, read-only verification, and GitHub upload instructions.
 
-## Unresolved underlying evidence
-- Five-round **single-key** SKINNY-64 input/output event data and exact driver for the 329 inner-c / 550 XOR counts.
-- GIFT-64 64-million-pair output-event generator source (the original per-key counts are available).
-- Complete source for all reported bootstrap uncertainty intervals.
+All original C++ files and event CSVs in this updated package retain their bytes; original and privacy-screened solver-log hashes are recorded separately.
 
-These gaps should not be hidden by citing related-tweakey SKINNY data as if they were the five-round single-key experiment.
+## Evidence still missing — IMPORTANT
 
-## Before updating the manuscript
-- Upload and verify the recovered supplemental files; check licences and external-read access.
-- Obtain and verify the missing five-round SKINNY experiment files and remaining event-generation sources.
-- Make the finished repository readable to reviewers according to journal requirements.
-- Only then replace the DMSrepo placeholder and the data-availability text.
+**Five-round single-key SKINNY-64:** the paper reports 329 inner-c and 550 XOR events over 64 million pairs per relation, 32 key contexts. These numbers appear in `audit/SCIENTIFIC_AUDIT.md` in the November 9 archive, but the required **320-row raw per-key/per-round CSV and its exact generator are not present** in its 276 files. The available `output_event_pilot.cpp` and 32-key event CSV concern the **11-round related-tweakey** test and must not be substituted.
 
-No paper content or mathematical result is altered on this branch.
+Suggested next original archive to inspect: `INNERC_REVIEWER_PRECISION_RESOLUTION_2026-10-29.zip`. The old research conversation says it contained the single-key C++ code and measurements; this description has not yet been validated by inspecting those bytes.
+
+Complete bootstrap interval reproduction code for Section 7 has not been recovered.
+
+## GitHub publication gates
+
+1. Add all files from the verified updated ZIP into this review branch, then run `python3 verify_additions.py`.
+2. Inspect the October 29 archive and recover the original single-key SKINNY-64 source and raw data; verify counts, seeds, key schedule and distinction from related-tweakey data.
+3. Reconcile the confidence-interval source and sampling assumptions with the final paper.
+4. Confirm author agreement, privacy and licensing, then make the finished repository externally readable under the journal's review policy.
+5. Replace `DMSrepo` and the data-availability statement only after live external access and included evidence have been checked.
+
+No mathematical, experimental, or manuscript claim is changed by this checklist.
