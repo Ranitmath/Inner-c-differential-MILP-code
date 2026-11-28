@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the computational results or source code, please cite the accompanying manuscript."
+title: "MILP search for extended differential trails in SPN block ciphers"
+type: software
+authors:
+  - family-names: "Dutta"
+    given-names: "Ranit"
+  - family-names: "Mandal"
+    given-names: "Bimal"
+  - family-names: "Stănică"
+    given-names: "Pantelimon"
+repository-code: "https://github.com/Ranitmath/Inner-c-differential-MILP-code"
+abstract: "Source code, archived optimizer results, and empirical-event records for the accompanying manuscript."
