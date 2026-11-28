@@ -1,0 +1,520 @@
+{
+  "bit_convention": "designers-reference-MSB",
+  "c": 10,
+  "certified_no_better_below_cutoff": false,
+  "cipher": "GIFT-64",
+  "decision_cutoff": null,
+  "dual_bound": 17.830074998557688,
+  "elapsed_seconds": 79.34714006725699,
+  "entry_relation": "cell-selective; inactive x_prime=x",
+  "incumbent_available": true,
+  "independently_checked_trail_weight": 17.830074998557688,
+  "mip_gap": 0.0,
+  "mode": "exact",
+  "num_constraints": 351,
+  "num_vars": 5264,
+  "objective": 17.830074998557688,
+  "proven_global_optimum": true,
+  "rounds": 5,
+  "solver": "gurobi",
+  "solver_version": [
+    12,
+    0,
+    3
+  ],
+  "status": "OPTIMAL",
+  "status_code": 2,
+  "trail": [
+    [
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "count": 3,
+        "weight": 2.415037499278844
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      }
+    ],
+    [
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "count": 2,
+        "weight": 3.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      }
+    ],
+    [
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 8,
+        "b": 3,
+        "count": 4,
+        "weight": 2.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      }
+    ],
+    [
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 2,
+        "b": 6,
+        "count": 4,
+        "weight": 2.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 1,
+        "b": 8,
+        "count": 2,
+        "weight": 3.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      }
+    ],
+    [
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 8,
+        "b": 0,
+        "count": 4,
+        "weight": 2.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 4,
+        "b": 0,
+        "count": 6,
+        "weight": 1.415037499278844
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 2,
+        "b": 0,
+        "count": 4,
+        "weight": 2.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      },
+      {
+        "a": 0,
+        "b": 0,
+        "count": 16,
+        "weight": 0.0
+      }
+    ]
+  ],
+  "warmstart_source": "reference/warmstarts/gift64_5r_c10_new.json"
+}

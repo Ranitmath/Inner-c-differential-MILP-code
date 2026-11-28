@@ -1,0 +1,230 @@
+[
+  {
+    "case": "TK2_9R_lower",
+    "rounds_inferred": 8,
+    "TK1": {
+      "feasible": false,
+      "rank": 64,
+      "n_master_variables": 64,
+      "contradiction_round": 3,
+      "xor_certificate": [
+        {
+          "round": 1,
+          "cell": 2,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 3,
+          "cell": 4,
+          "bit_lsb": 0,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 2,
+      "certificate_checked": true
+    },
+    "TK1+TK2": {
+      "feasible": true,
+      "rank": 128,
+      "n_master_variables": 128,
+      "free_bits": 0
+    }
+  },
+  {
+    "case": "TK2_8R_ordinary",
+    "rounds_inferred": 7,
+    "TK1": {
+      "feasible": false,
+      "rank": 64,
+      "n_master_variables": 64,
+      "contradiction_round": 4,
+      "xor_certificate": [
+        {
+          "round": 2,
+          "cell": 2,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 4,
+          "cell": 4,
+          "bit_lsb": 0,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 2,
+      "certificate_checked": true
+    },
+    "TK1+TK2": {
+      "feasible": true,
+      "rank": 128,
+      "n_master_variables": 128,
+      "free_bits": 0
+    }
+  },
+  {
+    "case": "TK2_8R_inner",
+    "rounds_inferred": 7,
+    "TK1": {
+      "feasible": false,
+      "rank": 64,
+      "n_master_variables": 64,
+      "contradiction_round": 4,
+      "xor_certificate": [
+        {
+          "round": 2,
+          "cell": 2,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 4,
+          "cell": 4,
+          "bit_lsb": 0,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 2,
+      "certificate_checked": true
+    },
+    "TK1+TK2": {
+      "feasible": true,
+      "rank": 128,
+      "n_master_variables": 128,
+      "free_bits": 0
+    }
+  },
+  {
+    "case": "TK3_11R_ordinary",
+    "rounds_inferred": 10,
+    "TK1": {
+      "feasible": false,
+      "rank": 64,
+      "n_master_variables": 64,
+      "contradiction_round": 3,
+      "xor_certificate": [
+        {
+          "round": 1,
+          "cell": 1,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 0,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 2,
+      "certificate_checked": true
+    },
+    "TK1+TK2+TK3": {
+      "feasible": true,
+      "rank": 192,
+      "n_master_variables": 192,
+      "free_bits": 0
+    },
+    "TK1+TK2": {
+      "feasible": false,
+      "rank": 128,
+      "n_master_variables": 128,
+      "contradiction_round": 5,
+      "xor_certificate": [
+        {
+          "round": 1,
+          "cell": 1,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 0,
+          "required_bit": 0
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 1,
+          "required_bit": 0
+        },
+        {
+          "round": 5,
+          "cell": 2,
+          "bit_lsb": 1,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 4,
+      "certificate_checked": true
+    }
+  },
+  {
+    "case": "TK3_11R_inner",
+    "rounds_inferred": 10,
+    "TK1": {
+      "feasible": false,
+      "rank": 64,
+      "n_master_variables": 64,
+      "contradiction_round": 3,
+      "xor_certificate": [
+        {
+          "round": 1,
+          "cell": 1,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 0,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 2,
+      "certificate_checked": true
+    },
+    "TK1+TK2+TK3": {
+      "feasible": true,
+      "rank": 192,
+      "n_master_variables": 192,
+      "free_bits": 0
+    },
+    "TK1+TK2": {
+      "feasible": false,
+      "rank": 128,
+      "n_master_variables": 128,
+      "contradiction_round": 5,
+      "xor_certificate": [
+        {
+          "round": 1,
+          "cell": 1,
+          "bit_lsb": 0,
+          "required_bit": 1
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 0,
+          "required_bit": 0
+        },
+        {
+          "round": 3,
+          "cell": 0,
+          "bit_lsb": 1,
+          "required_bit": 0
+        },
+        {
+          "round": 5,
+          "cell": 2,
+          "bit_lsb": 1,
+          "required_bit": 0
+        }
+      ],
+      "certificate_length": 4,
+      "certificate_checked": true
+    }
+  }
+]

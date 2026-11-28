@@ -1,0 +1,1905 @@
+[
+  {
+    "case": "tk2_upper8",
+    "allowed_components": [
+      "TK1"
+    ],
+    "linear_equations": 448,
+    "binary_variables": 96,
+    "linear_rank": 88,
+    "kernel_dimension": 8,
+    "active_nibbles_required": 8,
+    "forced_zero_active_nibbles": [
+      [
+        "Y",
+        2,
+        2
+      ],
+      [
+        "X",
+        7,
+        11
+      ]
+    ],
+    "zero_proof_certificates": [
+      {
+        "forced_zero_cell": [
+          "Y",
+          2,
+          2
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 2,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 2,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 2,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 2,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          7,
+          11
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 6,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 6,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 6,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 6,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      }
+    ],
+    "nontrivial_possible_nibbles": 6
+  },
+  {
+    "case": "tk2_upper8",
+    "allowed_components": [
+      "TK1",
+      "TK2"
+    ],
+    "linear_equations": 448,
+    "binary_variables": 160,
+    "linear_rank": 148,
+    "kernel_dimension": 12,
+    "active_nibbles_required": 8,
+    "forced_zero_active_nibbles": [],
+    "zero_proof_certificates": [],
+    "nontrivial_possible_nibbles": 8
+  },
+  {
+    "case": "tk2_lower9",
+    "allowed_components": [
+      "TK1"
+    ],
+    "linear_equations": 512,
+    "binary_variables": 124,
+    "linear_rank": 116,
+    "kernel_dimension": 8,
+    "active_nibbles_required": 15,
+    "forced_zero_active_nibbles": [
+      [
+        "Y",
+        1,
+        15
+      ],
+      [
+        "X",
+        2,
+        6
+      ],
+      [
+        "X",
+        2,
+        14
+      ],
+      [
+        "Y",
+        3,
+        1
+      ],
+      [
+        "Y",
+        3,
+        11
+      ],
+      [
+        "X",
+        4,
+        5
+      ],
+      [
+        "Y",
+        4,
+        5
+      ],
+      [
+        "X",
+        8,
+        10
+      ],
+      [
+        "Y",
+        8,
+        10
+      ],
+      [
+        "X",
+        9,
+        0
+      ],
+      [
+        "X",
+        9,
+        12
+      ]
+    ],
+    "zero_proof_certificates": [
+      {
+        "forced_zero_cell": [
+          "Y",
+          1,
+          15
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 0
+              },
+              {
+                "round": 1,
+                "cell": 15,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 1
+              },
+              {
+                "round": 1,
+                "cell": 15,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 2
+              },
+              {
+                "round": 1,
+                "cell": 15,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 3
+              },
+              {
+                "round": 1,
+                "cell": 15,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 4
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          2,
+          6
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          2,
+          14
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 1,
+                "cell": 8,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 3
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          3,
+          1
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 7,
+                "bit_lsb": 0
+              },
+              {
+                "round": 3,
+                "cell": 1,
+                "bit_lsb": 0
+              },
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 7,
+                "bit_lsb": 1
+              },
+              {
+                "round": 3,
+                "cell": 1,
+                "bit_lsb": 1
+              },
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 7,
+                "bit_lsb": 2
+              },
+              {
+                "round": 3,
+                "cell": 1,
+                "bit_lsb": 2
+              },
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 7,
+                "bit_lsb": 3
+              },
+              {
+                "round": 3,
+                "cell": 1,
+                "bit_lsb": 3
+              },
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 4
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          3,
+          11
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 3,
+                "cell": 11,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 3,
+                "cell": 11,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 3,
+                "cell": 11,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 3,
+                "cell": 11,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 3
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          4,
+          5
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          4,
+          5
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 5,
+                "bit_lsb": 0
+              },
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 5,
+                "bit_lsb": 1
+              },
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 5,
+                "bit_lsb": 2
+              },
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 4,
+                "cell": 5,
+                "bit_lsb": 3
+              },
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          8,
+          10
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 5,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 1
+              },
+              {
+                "round": 7,
+                "cell": 5,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 5,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 6,
+                "bit_lsb": 3
+              },
+              {
+                "round": 7,
+                "cell": 5,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          8,
+          10
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 0
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 0
+              },
+              {
+                "round": 8,
+                "cell": 10,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 1
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 1
+              },
+              {
+                "round": 8,
+                "cell": 10,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 2
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 2
+              },
+              {
+                "round": 8,
+                "cell": 10,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 3
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 3
+              },
+              {
+                "round": 8,
+                "cell": 10,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 3
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          9,
+          0
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 0
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 0
+              },
+              {
+                "round": 8,
+                "cell": 13,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 1
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 1
+              },
+              {
+                "round": 8,
+                "cell": 13,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 2
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 2
+              },
+              {
+                "round": 8,
+                "cell": 13,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 3
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 3
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 3
+              },
+              {
+                "round": 8,
+                "cell": 13,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 3
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          9,
+          12
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 0
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 1
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 2
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 6,
+                "cell": 3,
+                "bit_lsb": 3
+              },
+              {
+                "round": 8,
+                "cell": 7,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      }
+    ],
+    "nontrivial_possible_nibbles": 4
+  },
+  {
+    "case": "tk2_lower9",
+    "allowed_components": [
+      "TK1",
+      "TK2"
+    ],
+    "linear_equations": 512,
+    "binary_variables": 188,
+    "linear_rank": 172,
+    "kernel_dimension": 16,
+    "active_nibbles_required": 15,
+    "forced_zero_active_nibbles": [],
+    "zero_proof_certificates": [],
+    "nontrivial_possible_nibbles": 15
+  },
+  {
+    "case": "tk3_11r",
+    "allowed_components": [
+      "TK1"
+    ],
+    "linear_equations": 640,
+    "binary_variables": 116,
+    "linear_rank": 104,
+    "kernel_dimension": 12,
+    "active_nibbles_required": 13,
+    "forced_zero_active_nibbles": [
+      [
+        "Y",
+        1,
+        1
+      ],
+      [
+        "Y",
+        3,
+        0
+      ],
+      [
+        "X",
+        10,
+        11
+      ]
+    ],
+    "zero_proof_certificates": [
+      {
+        "forced_zero_cell": [
+          "Y",
+          1,
+          1
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          3,
+          0
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          10,
+          11
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 2
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 2
+          }
+        ]
+      }
+    ],
+    "nontrivial_possible_nibbles": 10
+  },
+  {
+    "case": "tk3_11r",
+    "allowed_components": [
+      "TK1",
+      "TK2"
+    ],
+    "linear_equations": 640,
+    "binary_variables": 180,
+    "linear_rank": 168,
+    "kernel_dimension": 12,
+    "active_nibbles_required": 13,
+    "forced_zero_active_nibbles": [
+      [
+        "Y",
+        1,
+        1
+      ],
+      [
+        "Y",
+        3,
+        0
+      ],
+      [
+        "X",
+        10,
+        11
+      ]
+    ],
+    "zero_proof_certificates": [
+      {
+        "forced_zero_cell": [
+          "Y",
+          1,
+          1
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 6
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 6
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 1,
+                "cell": 1,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 4
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "Y",
+          3,
+          0
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 3,
+                "cell": 0,
+                "bit_lsb": 3
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 4
+          }
+        ]
+      },
+      {
+        "forced_zero_cell": [
+          "X",
+          10,
+          11
+        ],
+        "four_bit_proofs": [
+          {
+            "bit_lsb": 0,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 3
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 0
+              }
+            ],
+            "length": 6
+          },
+          {
+            "bit_lsb": 1,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 0
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 1
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 2,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 1
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 1
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 2
+              }
+            ],
+            "length": 4
+          },
+          {
+            "bit_lsb": 3,
+            "xor_of_zero_rhs_equations": [
+              {
+                "round": 5,
+                "cell": 2,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 2
+              },
+              {
+                "round": 7,
+                "cell": 4,
+                "bit_lsb": 3
+              },
+              {
+                "round": 9,
+                "cell": 6,
+                "bit_lsb": 3
+              }
+            ],
+            "length": 4
+          }
+        ]
+      }
+    ],
+    "nontrivial_possible_nibbles": 10
+  },
+  {
+    "case": "tk3_11r",
+    "allowed_components": [
+      "TK1",
+      "TK2",
+      "TK3"
+    ],
+    "linear_equations": 640,
+    "binary_variables": 244,
+    "linear_rank": 228,
+    "kernel_dimension": 16,
+    "active_nibbles_required": 13,
+    "forced_zero_active_nibbles": [],
+    "zero_proof_certificates": [],
+    "nontrivial_possible_nibbles": 13
+  }
+]

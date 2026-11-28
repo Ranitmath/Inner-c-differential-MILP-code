@@ -1,0 +1,88 @@
+
+Gurobi 12.0.3 (linux64) logging started Mon Nov  2 10:38:41 2026
+
+Set parameter LogFile to value "[REDACTED_LOCAL_PATH]"
+Set parameter NodefileStart to value 1
+Set parameter NodefileDir to value "[REDACTED_LOCAL_PATH]"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i9-13900K, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 32 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0
+MIPGapAbs  0
+MIPFocus  3
+NodefileStart  1
+Threads  8
+
+Academic license [REDACTED] - for non-commercial use only - registered to [REDACTED]
+Optimize a model with 350 rows, 5264 columns and 63152 nonzeros
+Model fingerprint: 0x9d89b3c0
+Variable types: 0 continuous, 5264 integer (5264 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+00]
+  Objective range  [1e+00, 3e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+01]
+Presolve added 1 rows and 0 columns
+Presolve removed 0 rows and 79 columns
+Presolve time: 0.05s
+Presolved: 351 rows, 5185 columns, 57587 nonzeros
+Variable types: 0 continuous, 5185 integer (5184 binary)
+Found heuristic solution: objective 101.6601500
+Root relaxation presolved: 351 rows, 5185 columns, 57587 nonzeros
+
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root relaxation: objective 1.324501e+01, 520 iterations, 0.02 seconds (0.06 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   13.24501    0  124  101.66015   13.24501  87.0%     -    0s
+H    0     0                      41.6601500   13.24501  68.2%     -    0s
+H    0     0                      29.8300750   13.24501  55.6%     -    0s
+H    0     0                      28.4150375   13.24501  53.4%     -    0s
+H    0     0                      27.2451125   13.24501  51.4%     -    0s
+H    0     0                      27.2451096   13.24501  51.4%     -    1s
+H    0     0                      19.8300750   13.24501  33.2%     -    1s
+     0     0   13.24501    0  170   19.83007   13.24501  33.2%     -    1s
+     0     0   13.24501    0  183   19.83007   13.24501  33.2%     -    1s
+H    0     0                      17.8300750   13.24501  25.7%     -    2s
+     0     0   13.24501    0  143   17.83007   13.24501  25.7%     -    2s
+     0     0   13.24501    0  208   17.83007   13.24501  25.7%     -    2s
+     0     0   13.24501    0  113   17.83007   13.24501  25.7%     -    6s
+     0     0   13.24501    0  187   17.83007   13.24501  25.7%     -    6s
+     0     0   13.24501    0   84   17.83007   13.24501  25.7%     -    7s
+     0     0   13.24501    0  205   17.83007   13.24501  25.7%     -    7s
+     0     0   13.24501    0  160   17.83007   13.24501  25.7%     -    8s
+     0     0   13.24501    0  115   17.83007   13.24501  25.7%     -    8s
+     0     2   13.24501    0  115   17.83007   13.24501  25.7%     -    9s
+*    3     2               2      17.4150375   13.24501  23.9%  1994   10s
+    97     2     cutoff   49        17.41504   13.24501  23.9%   921   15s
+H  112     2                      17.0000000   13.24501  22.1%   911   16s
+   195     2     cutoff   98        17.00000   13.24501  22.1%   940   20s
+   295     7     cutoff  146        17.00000   13.24501  22.1%   948   25s
+   349     2     cutoff  175        17.00000   13.24501  22.1%   949   30s
+   437     2     cutoff  219        17.00000   13.24501  22.1%   978   35s
+   505    14     cutoff  253        17.00000   13.24501  22.1%   985   41s
+   839    56     cutoff  419        17.00000   13.43130  21.0%   813   45s
+
+Cutting planes:
+  Cover: 4
+  MIR: 2
+  StrongCG: 1
+  Flow cover: 15
+  Zero half: 146
+
+Explored 1120 nodes (844618 simplex iterations) in 46.94 seconds (167.94 work units)
+Thread count was 8 (of 32 available processors)
+
+Solution count 10: 17 17.415 17.8301 ... 101.66
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+
+User-callback calls 5955, time in user-callback 0.08 sec

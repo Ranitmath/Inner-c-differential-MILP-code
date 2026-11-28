@@ -1,0 +1,677 @@
+[
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "0",
+    "plaintext": "b72d2e081e1d2dde",
+    "partner_plaintext": "b72d2e081e1d2ddf",
+    "partner_ciphertext": "e960f1b469ea9bb1",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "1",
+    "plaintext": "a1435ace99d8ec8a",
+    "partner_plaintext": "a1435ace99d8ec8b",
+    "partner_ciphertext": "ce990c1c41343eb9",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "2",
+    "plaintext": "3de9fe7da55cd2aa",
+    "partner_plaintext": "3de9fe7da55cd2ab",
+    "partner_ciphertext": "0ae98474e4857d93",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "3",
+    "plaintext": "e89f32cee3ff516a",
+    "partner_plaintext": "e89f32cee3ff516b",
+    "partner_ciphertext": "1b9a97d2236e60dd",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "4",
+    "plaintext": "35a48c49d092519e",
+    "partner_plaintext": "35a48c49d092519f",
+    "partner_ciphertext": "4ed970d6b8991b11",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "5",
+    "plaintext": "e835822d2d23c73a",
+    "partner_plaintext": "e835822d2d23c73b",
+    "partner_ciphertext": "e17493b358c9bd8e",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "6",
+    "plaintext": "024bde8573a00a2a",
+    "partner_plaintext": "024bde8573a00a2b",
+    "partner_ciphertext": "205252d424457a6b",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "7",
+    "plaintext": "bde2b49fc7f6079a",
+    "partner_plaintext": "bde2b49fc7f6079b",
+    "partner_ciphertext": "cd783f9e28b33333",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "8",
+    "plaintext": "51f60bae7144e3fa",
+    "partner_plaintext": "51f60bae7144e3fb",
+    "partner_ciphertext": "c0e8fcce2793b6f9",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "9",
+    "plaintext": "8a28510f469dbeae",
+    "partner_plaintext": "8a28510f469dbeaf",
+    "partner_ciphertext": "1fdc5b6db3c24e42",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "10",
+    "plaintext": "ab94f0511bed43cb",
+    "partner_plaintext": "ab94f0511bed43ca",
+    "partner_ciphertext": "cfc3d7e72f71b2ea",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "11",
+    "plaintext": "db94e10f385a0cdf",
+    "partner_plaintext": "db94e10f385a0cde",
+    "partner_ciphertext": "49d0f5ebeffd1e54",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "12",
+    "plaintext": "6635acb26efc6d4e",
+    "partner_plaintext": "6635acb26efc6d4f",
+    "partner_ciphertext": "80b2c8d09e82541f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "13",
+    "plaintext": "c80cf2deafb6bd3e",
+    "partner_plaintext": "c80cf2deafb6bd3f",
+    "partner_ciphertext": "18563adf2f3c6792",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "14",
+    "plaintext": "889bee27c86ef86e",
+    "partner_plaintext": "889bee27c86ef86f",
+    "partner_ciphertext": "f268df2ee705a2c9",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_ordinary",
+    "key_index": "15",
+    "plaintext": "26668d675434409f",
+    "partner_plaintext": "26668d675434409e",
+    "partner_ciphertext": "b9929df7472eeeaa",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "0",
+    "plaintext": "d3db8019f4032306",
+    "partner_plaintext": "d3db8019f4032309",
+    "partner_ciphertext": "d56aebc7c81d058a",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "1",
+    "plaintext": "d11514b3fcc64660",
+    "partner_plaintext": "d11514b3fcc64661",
+    "partner_ciphertext": "a48bfe49f0d7f926",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "2",
+    "plaintext": "7107560586b195c2",
+    "partner_plaintext": "7107560586b195c8",
+    "partner_ciphertext": "48d686f2f7aa388f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "3",
+    "plaintext": "8a9f947c95e851e7",
+    "partner_plaintext": "8a9f947c95e851e4",
+    "partner_ciphertext": "f19125107aec03bd",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "4",
+    "plaintext": "6d8d7d550f6c40f3",
+    "partner_plaintext": "6d8d7d550f6c40f5",
+    "partner_ciphertext": "a4db3aa127b9d4de",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "5",
+    "plaintext": "12ef2e8ba147aaee",
+    "partner_plaintext": "12ef2e8ba147aaeb",
+    "partner_ciphertext": "5c0d637f07d28ae8",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "6",
+    "plaintext": "35392ea00ba314e3",
+    "partner_plaintext": "35392ea00ba314e5",
+    "partner_ciphertext": "3efe8ad186ffc366",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "7",
+    "plaintext": "3821c81ce5093522",
+    "partner_plaintext": "3821c81ce5093528",
+    "partner_ciphertext": "97ae5f2293d8485d",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "8",
+    "plaintext": "8cd172d6411b191e",
+    "partner_plaintext": "8cd172d6411b191b",
+    "partner_ciphertext": "6cae7c8fef5eb2e8",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "9",
+    "plaintext": "d110afeab2a72e4e",
+    "partner_plaintext": "d110afeab2a72e4b",
+    "partner_ciphertext": "ff39b95e221dad83",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "10",
+    "plaintext": "ae85615a68207577",
+    "partner_plaintext": "ae85615a68207574",
+    "partner_ciphertext": "f35107b37f71012e",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "11",
+    "plaintext": "4dd2b97c7677efb7",
+    "partner_plaintext": "4dd2b97c7677efb4",
+    "partner_ciphertext": "0d1dadd50eaef0a8",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "12",
+    "plaintext": "d0500a6cb666f032",
+    "partner_plaintext": "d0500a6cb666f038",
+    "partner_ciphertext": "c2ae2855c97db662",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "13",
+    "plaintext": "442bd319801cdb8e",
+    "partner_plaintext": "442bd319801cdb8b",
+    "partner_ciphertext": "834e4a16c3af75cb",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "14",
+    "plaintext": "6248307edc1e2b9e",
+    "partner_plaintext": "6248307edc1e2b9b",
+    "partner_ciphertext": "3712a5b9111469f6",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk2_8r_inner",
+    "key_index": "15",
+    "plaintext": "29c4dd9f601adc13",
+    "partner_plaintext": "29c4dd9f601adc15",
+    "partner_ciphertext": "40cc07191e2e11dc",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "0",
+    "plaintext": "699094ce8698379b",
+    "partner_plaintext": "6b9084ce8699378b",
+    "partner_ciphertext": "63cf668b6ac711ee",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "1",
+    "plaintext": "fb2d9d3d22f4338a",
+    "partner_plaintext": "f92d8d3d22f5339a",
+    "partner_ciphertext": "4eda02d9ffdabc9e",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "2",
+    "plaintext": "abb98e3abce5539a",
+    "partner_plaintext": "a9b99e3abce4538a",
+    "partner_ciphertext": "b19016d895ec4f5f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "4",
+    "plaintext": "5255426bf5183650",
+    "partner_plaintext": "5055526bf5193640",
+    "partner_ciphertext": "68dee6132abb1b04",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "5",
+    "plaintext": "f02f89bc30d9fa5b",
+    "partner_plaintext": "f22f99bc30d8fa4b",
+    "partner_ciphertext": "e8b7cd8614d1be5b",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "7",
+    "plaintext": "bb494dd30cf85599",
+    "partner_plaintext": "b9495dd30cf95589",
+    "partner_ciphertext": "e832330381cfb226",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "8",
+    "plaintext": "4b9885bc0f19278e",
+    "partner_plaintext": "499895bc0f18279e",
+    "partner_ciphertext": "b4309c582b08e89f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "9",
+    "plaintext": "eb8888f98089eb59",
+    "partner_plaintext": "e98898f98088eb49",
+    "partner_ciphertext": "52824faa68102a05",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "10",
+    "plaintext": "807a5c9a93750245",
+    "partner_plaintext": "827a4c9a93740255",
+    "partner_ciphertext": "d3ce7632deab0c3f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "11",
+    "plaintext": "99fa530f5ef9908c",
+    "partner_plaintext": "9bfa430f5ef8909c",
+    "partner_ciphertext": "d6f53cb6da3d8a59",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "13",
+    "plaintext": "509d99d81459ed85",
+    "partner_plaintext": "529d89d81458ed95",
+    "partner_ciphertext": "d9ca75656c8704c2",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "14",
+    "plaintext": "22f85eeab5581843",
+    "partner_plaintext": "20f84eeab5591853",
+    "partner_ciphertext": "917101f13cf2c7be",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_ordinary",
+    "key_index": "15",
+    "plaintext": "8b3f9899a644c59c",
+    "partner_plaintext": "893f8899a645c58c",
+    "partner_ciphertext": "6bcd546b9fb91126",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "0",
+    "plaintext": "99a5ee157e5e8b0a",
+    "partner_plaintext": "9ba5be157e5b8b1a",
+    "partner_ciphertext": "f2b52607506c231a",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "1",
+    "plaintext": "fbb9ee1f9660bbeb",
+    "partner_plaintext": "f9b9be1f9661bbbb",
+    "partner_ciphertext": "eba090b1d14093b6",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "2",
+    "plaintext": "62c7798230421e73",
+    "partner_plaintext": "60c7498230481e43",
+    "partner_ciphertext": "1e8476aefb906f81",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "3",
+    "plaintext": "3bc47b371fe70738",
+    "partner_plaintext": "39c44b371fe40758",
+    "partner_ciphertext": "c6152e68364b14d7",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "4",
+    "plaintext": "b91f2c2acb10992e",
+    "partner_plaintext": "bb1f8c2acb11998e",
+    "partner_ciphertext": "e786f65b9c8f1174",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "5",
+    "plaintext": "206201dc7a105a31",
+    "partner_plaintext": "226211dc7a115a51",
+    "partner_ciphertext": "924b7786c235c0b9",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "6",
+    "plaintext": "a0283a36f2368e78",
+    "partner_plaintext": "a2285a36f2398e48",
+    "partner_ciphertext": "feffedf87eb10175",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "7",
+    "plaintext": "491a77017b229d33",
+    "partner_plaintext": "4b1a47017b289d53",
+    "partner_ciphertext": "787dbb35847a0caa",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "8",
+    "plaintext": "226202c99642936d",
+    "partner_plaintext": "206212c99648939d",
+    "partner_ciphertext": "00dfdeeab896d7c7",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "9",
+    "plaintext": "42a2363b0146516c",
+    "partner_plaintext": "40a2563b0149519c",
+    "partner_ciphertext": "248ced8b36fff06c",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "10",
+    "plaintext": "293e6080b7e2d066",
+    "partner_plaintext": "2b3e9080b7e8d096",
+    "partner_ciphertext": "162b24314b58edbe",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "12",
+    "plaintext": "9b08322c14ae8478",
+    "partner_plaintext": "9908522c14ab8448",
+    "partner_ciphertext": "4809c11f039f1eb0",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "13",
+    "plaintext": "b28b04cb6c12e77c",
+    "partner_plaintext": "b08b14cb6c18e74c",
+    "partner_ciphertext": "7a9ebfafc52aab78",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_inner",
+    "key_index": "14",
+    "plaintext": "c26e72b4aaaed1e3",
+    "partner_plaintext": "c06e42b4aaabd1b3",
+    "partner_ciphertext": "71c62bff9f6c08f2",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "0",
+    "plaintext": "9e822ee386929156",
+    "partner_plaintext": "93828ee386989136",
+    "partner_ciphertext": "a6cb26d927a078fe",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "1",
+    "plaintext": "c9ba672e34a63115",
+    "partner_plaintext": "cfba972e34a93105",
+    "partner_ciphertext": "efc7e87640d198c3",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "2",
+    "plaintext": "a9d13c24ffb28db6",
+    "partner_plaintext": "afd15c24ffb88de6",
+    "partner_ciphertext": "00199ed7ffcfd55a",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "3",
+    "plaintext": "564376fe481ecd40",
+    "partner_plaintext": "5a4346fe481bcd70",
+    "partner_ciphertext": "d43b5ee20d3784c5",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "4",
+    "plaintext": "1e41e4a30a13311f",
+    "partner_plaintext": "1341b4a30a15310f",
+    "partner_ciphertext": "b71c2632c43c692f",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "5",
+    "plaintext": "d9736fef83e74152",
+    "partner_plaintext": "df739fef83e44132",
+    "partner_ciphertext": "ef3f4f52e76e33d7",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "6",
+    "plaintext": "86ececb6a21e5b14",
+    "partner_plaintext": "8aecbcb6a21b5b04",
+    "partner_ciphertext": "bd607593da63cfee",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "7",
+    "plaintext": "4d8e24b80d602494",
+    "partner_plaintext": "428e84b80d612464",
+    "partner_ciphertext": "9113bb5cb81b6789",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "8",
+    "plaintext": "66887fe3ec2292b9",
+    "partner_plaintext": "6a884fe3ec2892e9",
+    "partner_ciphertext": "bc362ec0b3ffc0af",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "9",
+    "plaintext": "e62225fe60565351",
+    "partner_plaintext": "ea2285fe60595331",
+    "partner_ciphertext": "73c285a493d0a8e1",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "10",
+    "plaintext": "5d6074bf7750b985",
+    "partner_plaintext": "526044bf7751b925",
+    "partner_ciphertext": "72543e35bc8f8640",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "11",
+    "plaintext": "cddaee7442e2a81b",
+    "partner_plaintext": "c2dabe7442e8a80b",
+    "partner_ciphertext": "56fd24b44bfe0411",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "12",
+    "plaintext": "a953296f10472493",
+    "partner_plaintext": "af53896f10442463",
+    "partner_ciphertext": "7000eb8f15bd80e2",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "13",
+    "plaintext": "0d2d2ce07dfe3b4d",
+    "partner_plaintext": "022d8ce07dfb3b7d",
+    "partner_ciphertext": "0f68351ad800fda7",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "14",
+    "plaintext": "9dc9659bc037f919",
+    "partner_plaintext": "92c9959bc034f909",
+    "partner_ciphertext": "995a91cf76e96fb8",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  },
+  {
+    "name": "tk3_11r_schedule_optimized",
+    "key_index": "15",
+    "plaintext": "99e705e143579356",
+    "partner_plaintext": "9fe715e143549336",
+    "partner_ciphertext": "1a637cd22edcc4b5",
+    "replay_all_rounds": "PASS",
+    "master_key_schedule": "PASS"
+  }
+]

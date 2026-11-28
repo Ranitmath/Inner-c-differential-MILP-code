@@ -1,0 +1,7 @@
+total_GL4=20160 field_maps_unique=43 field_potential=43
+maxMultiplicity GL4=10 field=6
+oneActive2R GIFT64 min GL4=2.09311 field=3.41504
+oneActive2R GIFT128 min GL4=2.09311 field=3.41504
+GL4 maps better than XOR 2R one-active=773 among field=0
+distribution max_m GL4: 3:686 4:9365 5:7410 6:2240 7:350 8:91 9:4 10:14
+distribution max_m Field: 3:2 4:28 5:12 6:1
