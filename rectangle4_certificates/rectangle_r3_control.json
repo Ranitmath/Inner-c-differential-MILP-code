@@ -1,0 +1,702 @@
+[
+  {
+    "c": 1,
+    "rounds": 3,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 2.5954248905181885,
+    "n_vars": 2064,
+    "n_constraints": 178,
+    "objective": 7.0,
+    "dual_bound": 7.0,
+    "gap": 0.0,
+    "trail": [
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 8,
+          "weight": 2.0,
+          "count": 4
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "weight": 3.0,
+          "count": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "weight": 2.0,
+          "count": 4
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ]
+    ],
+    "independent_weight": 7.0,
+    "active_counts": [
+      1,
+      1,
+      1
+    ],
+    "first_output": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "last_input": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "c": 5,
+    "rounds": 3,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 3.0041677951812744,
+    "n_vars": 2064,
+    "n_constraints": 178,
+    "objective": 6.678071905112279,
+    "dual_bound": 6.678071905112279,
+    "gap": 0.0,
+    "trail": [
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 8,
+          "weight": 1.6780719051126378,
+          "count": 5
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 8,
+          "b": 1,
+          "weight": 3.0,
+          "count": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ],
+      [
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "weight": 2.0,
+          "count": 4
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "weight": 0.0,
+          "count": 16
+        }
+      ]
+    ],
+    "independent_weight": 6.678071905112638,
+    "active_counts": [
+      1,
+      1,
+      1
+    ],
+    "first_output": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "last_input": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  }
+]

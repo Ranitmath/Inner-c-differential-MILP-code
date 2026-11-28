@@ -1,8 +1,8 @@
 # Supplemental replication files for *MILP search for extended differential trails in SPN block ciphers*
 
-Authors: Ranit Dutta, Bimal Mandal, Pantelimon Stănică. This package supplements the authors' **existing** repository `Ranitmath/Inner-c-differential-MILP-code`; it does not replace the code already there.
+Authors: Ranit Dutta, Bimal Mandal, Pantelimon Stănică. This supplement is incorporated into the authors' **existing** repository `Ranitmath/Inner-c-differential-MILP-code`; it does not replace the code already there.
 
-This release candidate is assembled from archived computations (29 October–5 November 2026). All mathematical source files and empirical CSV data remain unchanged. Before release, original raw solver logs and provenance JSON were sanitized **only** to remove machine-private paths and academic-license identifiers. `SOURCE_PROVENANCE.csv` records both original archive SHA-256 digests and public-release SHA-256 digests, sizes, and redaction flags. The archives themselves are retained by the authors; they are not included here.
+This public reproducibility supplement was assembled from archived computations (29 October–5 November 2026). All mathematical source files and empirical CSV data remain unchanged. Before release, original raw solver logs and provenance JSON were sanitized **only** to remove machine-private paths and academic-license identifiers. `SOURCE_PROVENANCE.csv` records both original archive SHA-256 digests and public-release SHA-256 digests, sizes, and redaction flags. The archives themselves are retained by the authors; they are not included here.
 
 ## Contents and correspondence to the 30-page revised manuscript
 
@@ -51,20 +51,20 @@ python3 linear_support_certificate.py
 
 The C++ programs require a C++17 compiler. Gurobi reoptimization requires a licensed Gurobi installation. Archived solver logs document the computations; they do not replace an independent solver rerun.
 
-## Important scope and missing inputs before citing the final repository
+## Reproducibility scope and remaining historical limitations
 
 1. **SKINNY-64 five-round single-key event data (recovered):** The original 29 October reviewer-resolution bundle contains the standalone C++ code, two original per-key CSV batches and summary, now included under `skinny5_single_key/`. Summing 320 records independently reproduces 329 inner-c and 550 XOR five-round events across 64 million plaintext pairs per relation and the 21/8/3 key-level ordering. The original C++ key-schedule reference harness passes both published full-round SKINNY-64-128/192 known-answer tests. **Limitation:** the precise two RNG seed values used for `seedA.csv` and `seedB.csv` are not recorded in the source archive; `0x47f0b48f0a881233` in its README is an example command and did not reproduce the original CSVs when replayed. Therefore exact byte-for-byte re-generation of the archived random sampling campaign is not yet established, although the original raw data and generator are present.
 2. **GIFT-64 five-round event generation code:** Recovered from the 9 November archive and included in `gift_keyed_events/source/`, with the original C++ encryption test. The saved 64-key CSV measurements and generator now appear together, although a new complete 64-million-pair rerun has not been performed in this session.
-3. **Additional 5-round SKINNY uncertainty analysis and GIFT bootstrap code:** The revised PDF provides bootstrap results, but a standalone source reproducing all these confidence intervals was not found. The included `verify_additions.py` recomputes the GIFT unbiased point estimates, not the bootstrap intervals.
-4. **Final repository publication:** The existing GitHub repository was found to be *private* on 28 November 2026. Its visibility and a publicly readable release commit should be checked before inserting its URL into the manuscript. The released logs have already been sanitized for local machine paths and licence-identifying strings; author review of all contents, license choice, and repository visibility are still required.
+3. **Key-level bootstrap:** The original bootstrap scripts and historical resampling seeds were not recovered. A newly written, independently checked standard-library script (`verification/reproduce_event_statistics.py`) now applies a fixed-seed paired key-cluster percentile bootstrap to the **original saved per-key CSVs**. Its intervals agree with the manuscript's exploratory rounded intervals up to Monte Carlo/resampling variation. It also exactly reconstructs the three GIFT unbiased one-hit budget thresholds. This is a new verification, **not** proof that the original bootstrap algorithm or historical bootstrap seed has been recovered.
+4. **Publication status as checked on 28 November 2026:** The evidence supplement is merged into `main` and `https://github.com/Ranitmath/Inner-c-differential-MILP-code` is public. Solver logs have been privacy-screened for machine paths and academic-license identifiers. Public access does not replace coauthor review of repository content or a license decision.
 
 Any remaining provenance limitations should be disclosed rather than described as fully independently reproduced.
 
-## Merging into the existing GitHub repository
+## Historical merge notes (already completed)
 
 Keep the existing scalar MILP, entry-set, local spectra, related-tweakey baseline, and Midori/KLEIN scripts; they are not duplicated here. Copy the directories in this supplement into the repository root. The `skinny_schedule/` programs intentionally retain their original flat layout because they load witness and source files from the same working directory. The `gift_optimality/` code retains the original expected `source/` and `reference/` relative paths.
 
-Run `python3 verify_additions.py` **after copying**, then commit the new paths on a review branch. Do not replace the manuscript's placeholder URL until a complete and readable repository has been verified.
+The original 149-file supplemental archive was committed on the authors' reproducibility review branch on 28 November 2026 and subsequently merged into public `main`. The canonical public URL is `https://github.com/Ranitmath/Inner-c-differential-MILP-code`. Run `python3 verify_additions.py` on a fresh checkout; run `python3 verification/reproduce_event_statistics.py` to check independently recalculated confidence intervals and GIFT one-hit thresholds.
 
 ## Redaction scope
 
@@ -84,4 +84,4 @@ g++ -O2 -std=c++17 gift_keyed_events/source/gift64_reference_keyed_pairs.cpp -o 
 
 To reproduce the recorded original sampling campaigns from scratch, run the generator with **1,000,000 pairs per key and 16 keys** for each of the four original seeds `0x237a1b5d1`, `0x31415926ab`, `0x7cd64a5f27`, and `0x99463b11b`. The four full runs yield 64 million pairs *per relation*. The saved CSVs are already included and checked by `verify_additions.py`; the smoke check only tests executable format and does not prove the full original empirical count.
 
-**Resolved by the 29 October archive:** The single-key SKINNY-64 C++ generator and raw 329/550 data are now present under `skinny5_single_key/`. The precise two archive RNG seeds, however, remain unrecorded. Related-tweakey records remain separate. Bootstrap interval-generation source is still to be located.
+**Resolved by the 29 October archive:** The single-key SKINNY-64 C++ generator and raw 329/550 data are now present under `skinny5_single_key/`. The precise two archive RNG seeds, however, remain unrecorded. Related-tweakey records remain separate. The original bootstrap program is still unlocated, but the new independent reproducibility script is available.

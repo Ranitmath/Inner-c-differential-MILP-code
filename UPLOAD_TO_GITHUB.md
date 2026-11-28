@@ -1,6 +1,8 @@
-# Upload the verified supplement to the existing repository
+# HISTORICAL instructions — 28 November 2026 initial GitHub upload
 
-The existing repository is **private**. These commands stage the verified files on the already created branch `reproducibility-review-2026-11-28`; they do **not** change its visibility.
+**This upload has already been completed. Do not follow these commands for reviewer verification.** The public default branch contains the 149-file original evidence supplement. For reviewers, use `python3 verify_additions.py`, `python3 verification/reproduce_event_statistics.py`, and `REPRODUCIBILITY_ADDITIONS.md` instead.
+
+The commands below record the original authors' private review-branch upload procedure, not the current publication state.
 
 After downloading `InnerC_Repository_Additions_COMPLETE_EVIDENCE_2026-11-28.zip`, place it in a local directory and execute:
 
@@ -18,6 +20,6 @@ git commit -m "Add verified extended differential trail reproduction evidence"
 git push origin reproducibility-review-2026-11-28
 ```
 
-For the final public release, after coauthor release review, verification of the original SKINNY sampling seed provenance, and any required experimental-generator checks, merge the reviewed branch into `main`. Confirm that the repository is readable without an authenticated owner session (in a private or incognito browser window), subject to coauthors' and journal's requirements. Only then use the repository's canonical URL in the manuscript's `DMSrepo` bibliography entry and data-availability statement.
+**Historical note:** this release/merge/visibility step was completed on 28 November 2026, as recorded in `RELEASE_READINESS_2026-11-28.md`. The missing exact historical SKINNY-64 seeds remain explicitly disclosed. The public canonical URL is `https://github.com/Ranitmath/Inner-c-differential-MILP-code`.
 
 No authentication tokens are needed in the package, but Git on your computer must already be authenticated for the linked GitHub account.
