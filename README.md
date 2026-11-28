@@ -3,7 +3,7 @@
 **Research artifact for** *MILP search for extended differential trails in SPN block ciphers*
 (Ranit Dutta, Bimal Mandal, Pantelimon Stănică; manuscript version 28 November 2026).
 
-**One-command offline check from the repository root:**
+**Offline verification commands from the repository root:**
 ```bash
 python3 verify_additions.py
 python3 verification/reproduce_event_statistics.py
