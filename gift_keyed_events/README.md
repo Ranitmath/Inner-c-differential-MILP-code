@@ -17,12 +17,10 @@ From the repository root, using a C++17 compiler:
 
 ```bash
 g++ -O2 -std=c++17 gift_keyed_events/source/gift64_reference_keyed_pairs.cpp -o /tmp/gift64_pairs
-g++ -O2 -std=c++17 gift_keyed_events/source/gift64_test_encryption.cpp -o /tmp/gift64_test
-/tmp/gift64_test
 /tmp/gift64_pairs 128 1 0x237a1b5d1 > /tmp/gift64_sample.csv
 ```
 
-The final command runs a small output-format check rather than reproducing the complete experiment.
+The second command runs a small output-format check rather than reproducing the complete experiment. `source/gift64_test_encryption.cpp` is a separate stdin-driven encryption utility, not an automated pass/fail test harness.
 
 ## Full sampling parameters
 
