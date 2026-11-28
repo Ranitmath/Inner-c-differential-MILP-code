@@ -1,0 +1,58 @@
+{
+  "case": "tk2_lower9",
+  "mode": "inner_all",
+  "components": [
+    "TK1",
+    "TK2"
+  ],
+  "solver": "scipy.optimize.milp/HiGHS",
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "elapsed_sec": 2.009045297999819,
+  "variables": 4781,
+  "constraints": 1808,
+  "nonzeros": 19230,
+  "best_lower_bound": 19.999999999999996,
+  "best_primal_bound": 19.999999999999996,
+  "mip_gap": 0.0,
+  "verified_trail_weight": 20.0,
+  "master_delta": [
+    "0040000000008000",
+    "001000000000f000"
+  ],
+  "trail": {
+    "X": [
+      "0000000000000008",
+      "0000005000000050",
+      "0200000000040000",
+      "0000060000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000d00000",
+      "9000000000009000"
+    ],
+    "Y": [
+      "0000000000000005",
+      "0000002000000020",
+      "0600000000060000",
+      "0000040000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000000000",
+      "0000000000900000",
+      "4000000000004000"
+    ],
+    "first_active": [
+      [
+        15,
+        8,
+        5,
+        1,
+        4
+      ]
+    ]
+  },
+  "exact_difference_recurrence_verified": true,
+  "poly": "0x19"
+}

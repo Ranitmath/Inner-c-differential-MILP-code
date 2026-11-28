@@ -1,0 +1,4 @@
+comparison,independent_key_pairs,mean_difference_per_plaintext,descriptive_95pct_key_cluster_t_low,descriptive_95pct_key_cluster_t_high,total_first_hits,total_control_hits
+TK2 8R inner vs ordinary,16,0.0001139375,9.678686562989291e-05,0.00013108813437010707,5789,3966
+TK3 11R original inner vs ordinary,16,3.125e-07,-5.293271890651601e-07,1.1543271890651603e-06,28,23
+TK3 11R schedule optimized inner vs ordinary,16,2.4375e-06,1.4084865418435687e-06,3.466513458156431e-06,62,23

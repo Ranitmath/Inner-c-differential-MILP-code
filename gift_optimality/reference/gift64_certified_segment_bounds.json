@@ -1,0 +1,153 @@
+{
+  "cipher": "gift64",
+  "convention": "reference",
+  "polynomial": "0x13",
+  "segment_lb": {
+    "1": {
+      "2": {
+        "bound": 3.415037499278844,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 6.999999999990912,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.415037499277693,
+        "source": "gift64_4r_c1_deep.json"
+      }
+    },
+    "2": {
+      "2": {
+        "bound": 3.830074998557688,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 6.999999999999786,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.415037499273822,
+        "source": "gift64_4r_representatives.json"
+      }
+    },
+    "3": {
+      "2": {
+        "bound": 4.415037499278844,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499272372,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.830074998556544,
+        "source": "gift64_4r_c3c4_deep.json"
+      }
+    },
+    "4": {
+      "2": {
+        "bound": 3.830074998557688,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499278666,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.83007499855615,
+        "source": "gift64_4r_c3c4_deep.json"
+      }
+    },
+    "5": {
+      "2": {
+        "bound": 3.830074998557688,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499255296,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.830074998557373,
+        "source": "gift64_4r_c5c10_deep.json"
+      }
+    },
+    "6": {
+      "2": {
+        "bound": 3.830074998557688,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499278561,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.41503749927873,
+        "source": "gift64_4r_representatives.json"
+      }
+    },
+    "8": {
+      "2": {
+        "bound": 3.830074998557688,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499278666,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 11.830074998557686,
+        "source": "gift64_4r_representatives.json"
+      }
+    },
+    "10": {
+      "2": {
+        "bound": 4.415037499278844,
+        "source": "exhaustive 2R enumeration CSV"
+      },
+      "3": {
+        "bound": 7.415037499276388,
+        "source": "gift64_3r_representatives.json"
+      },
+      "4": {
+        "bound": 12.415037499278704,
+        "source": "gift64_4r_c5c10_deep.json"
+      }
+    }
+  },
+  "inverse_profile_classes": {
+    "1": [
+      1
+    ],
+    "2": [
+      2,
+      9
+    ],
+    "3": [
+      3,
+      14
+    ],
+    "4": [
+      4,
+      13
+    ],
+    "5": [
+      5,
+      11
+    ],
+    "6": [
+      6,
+      7
+    ],
+    "8": [
+      8,
+      15
+    ],
+    "10": [
+      10,
+      12
+    ]
+  },
+  "comment": "bounds for each contiguous segment; first segment uses c-profile, interior/suffix segments use c1-profile. All are reduced projected-boundary optima."
+}

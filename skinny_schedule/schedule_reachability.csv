@@ -1,0 +1,14 @@
+case,rounds,active_components,feasible,rank,nullity,inconsistencies,master_witness
+TK2_upper8,8,TK1,False,64,0,7,[]
+TK2_upper8,8,TK2,False,64,0,7,[]
+TK2_upper8,8,TK1+TK2,True,128,0,0,"['0000000060000000', '0000000090000000']"
+TK2_lower9,9,TK1,False,64,0,15,[]
+TK2_lower9,9,TK2,False,64,0,15,[]
+TK2_lower9,9,TK1+TK2,True,128,0,0,"['00c000000000e000', '00f000000000b000']"
+TK3_11R,11,TK1,False,64,0,10,[]
+TK3_11R,11,TK2,False,64,0,13,[]
+TK3_11R,11,TK3,False,64,0,11,[]
+TK3_11R,11,TK1+TK2,False,128,0,8,[]
+TK3_11R,11,TK1+TK3,False,128,0,10,[]
+TK3_11R,11,TK2+TK3,False,128,0,7,[]
+TK3_11R,11,TK1+TK2+TK3,True,192,0,0,"['0a00000000000000', '0200000000000000', '0d00000000000000']"

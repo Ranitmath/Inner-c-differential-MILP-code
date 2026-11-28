@@ -1,0 +1,17 @@
+{
+  "case": "tk2_upper8",
+  "mode": "inner_nontriv",
+  "components": [
+    "TK1"
+  ],
+  "solver": "scipy.optimize.milp/HiGHS",
+  "status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "elapsed_sec": 0.014199742000073456,
+  "variables": 4198,
+  "constraints": 1600,
+  "nonzeros": 16634,
+  "best_lower_bound": null,
+  "best_primal_bound": null,
+  "mip_gap": null
+}

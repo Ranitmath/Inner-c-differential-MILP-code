@@ -1,0 +1,82 @@
+[
+  {
+    "round": 1,
+    "pairs_per_relation": 64000000,
+    "inner_matches": 1264622,
+    "xor_matches": 249857,
+    "inner_rate": 0.01975971875,
+    "xor_rate": 0.003904015625,
+    "xor_over_inner": 0.19757445307767854,
+    "bootstrap_key_level_95pct_ratio": [
+      0.19680104863161454,
+      0.19836042161085993
+    ],
+    "key_groups_inner_gt_xor": 32,
+    "key_groups_xor_gt_inner": 0,
+    "key_groups_ties": 0
+  },
+  {
+    "round": 2,
+    "pairs_per_relation": 64000000,
+    "inner_matches": 92738,
+    "xor_matches": 62544,
+    "inner_rate": 0.00144903125,
+    "xor_rate": 0.00097725,
+    "xor_over_inner": 0.674416096961332,
+    "bootstrap_key_level_95pct_ratio": [
+      0.6672915855229384,
+      0.681669265714082
+    ],
+    "key_groups_inner_gt_xor": 32,
+    "key_groups_xor_gt_inner": 0,
+    "key_groups_ties": 0
+  },
+  {
+    "round": 3,
+    "pairs_per_relation": 64000000,
+    "inner_matches": 6284,
+    "xor_matches": 15756,
+    "inner_rate": 9.81875e-05,
+    "xor_rate": 0.0002461875,
+    "xor_over_inner": 2.5073201782304264,
+    "bootstrap_key_level_95pct_ratio": [
+      1.488713012806926,
+      5.007080040636553
+    ],
+    "key_groups_inner_gt_xor": 7,
+    "key_groups_xor_gt_inner": 25,
+    "key_groups_ties": 0
+  },
+  {
+    "round": 4,
+    "pairs_per_relation": 64000000,
+    "inner_matches": 1153,
+    "xor_matches": 4189,
+    "inner_rate": 1.8015625e-05,
+    "xor_rate": 6.5453125e-05,
+    "xor_over_inner": 3.6331309627059842,
+    "bootstrap_key_level_95pct_ratio": [
+      2.718165981163489,
+      5.12297950958698
+    ],
+    "key_groups_inner_gt_xor": 0,
+    "key_groups_xor_gt_inner": 32,
+    "key_groups_ties": 0
+  },
+  {
+    "round": 5,
+    "pairs_per_relation": 64000000,
+    "inner_matches": 329,
+    "xor_matches": 550,
+    "inner_rate": 5.140625e-06,
+    "xor_rate": 8.59375e-06,
+    "xor_over_inner": 1.6717325227963526,
+    "bootstrap_key_level_95pct_ratio": [
+      1.3380271854590624,
+      2.086541666666443
+    ],
+    "key_groups_inner_gt_xor": 8,
+    "key_groups_xor_gt_inner": 21,
+    "key_groups_ties": 3
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "reference_probability_fraction": "3/262144",
+  "reference_weight": 16.415037499278842,
+  "active_multiplicity_superset": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "max_active_cells_for_strict_improvement": 11,
+  "candidate_probability_products_enumerated": 2366,
+  "closest_better_probability_ratio_fraction": "32805/32768",
+  "minimum_possible_strict_weight_improvement_bits": 0.0016281006566117996,
+  "interpretation": "strict improvement is separated from incumbent by at least 0.001628 bits in this local-product model; cutoff epsilon=1e-6 is safe given exact arithmetic and reliable numerical MILP tolerances"
+}

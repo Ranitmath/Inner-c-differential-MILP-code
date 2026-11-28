@@ -1,0 +1,10 @@
+case,poly,ordinary_schedule_constrained,old_inner_fixed_round_differences,new_inner_master_schedule_constrained,gain_vs_ordinary_bits,extra_gain_over_fixed_theta_bits,new_is_better_than_old,solver,status,mip_gap
+tk2_upper8,0x13,12,11.415037499279,11.415037499278844,0.5849625007211561,1.5631940186722204e-13,False,scipy.optimize.milp/HiGHS,0,0.0
+tk2_upper8,0x19,12,12,11.678071905112638,0.32192809488736174,0.32192809488736174,True,scipy.optimize.milp/HiGHS,0,0.0
+tk2_upper8,0x1f,12,11.678071905113,11.678071905112638,0.32192809488736174,3.623767952376511e-13,False,scipy.optimize.milp/HiGHS,0,0.0
+tk2_lower9,0x13,20,20,20.0,0.0,0.0,False,scipy.optimize.milp/HiGHS,0,0.0
+tk2_lower9,0x19,20,20,20.0,0.0,0.0,False,scipy.optimize.milp/HiGHS,0,0.0
+tk2_lower9,0x1f,20,20,20.0,0.0,0.0,False,scipy.optimize.milp/HiGHS,0,0.0
+tk3_11r,0x13,20,19.245112497837,17.92318440294917,2.0768155970508317,1.3219280948878307,True,scipy.optimize.milp/HiGHS,0,0.0
+tk3_11r,0x19,20,19.034215715338,19.034215715337915,0.9657842846620852,8.526512829121202e-14,False,scipy.optimize.milp/HiGHS,0,0.0
+tk3_11r,0x1f,20,20,18.712287620450553,1.287712379549447,1.287712379549447,True,scipy.optimize.milp/HiGHS,0,0.0

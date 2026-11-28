@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.o
+*.so
+*.exe
+.DS_Store
