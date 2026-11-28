@@ -1,6 +1,6 @@
 # Reproducibility release checklist — Stănică revision (28 November 2026)
 
-**Status: original code and keyed-event CSVs recovered; public release pending.** The original manuscript and repository `main` branch are unchanged.
+**Status: reviewed 149-file evidence supplement committed and confirmed on the private GitHub review branch; public release pending.** The original manuscript and repository `main` branch remain unchanged. Git commit `14675ad893b801a64ec07346f51348bc3b0e596a` contains the supplemental evidence; the review branch's README was subsequently updated for navigation.
 
 ## Recovered and checked from the authors' archives
 
@@ -23,7 +23,7 @@ The package retains the original code/CSV files byte-for-byte. Redactions in the
 
 ## Remaining pre-publication actions
 
-1. Extract the verified 149-file package **into this review branch**, follow `UPLOAD_TO_GITHUB.md`, and run `python3 verify_additions.py` again in the cloned repository. The ZIP has **not** itself been committed to GitHub.
+1. **Completed 28 November 2026:** the 149 supplemental files were committed and pushed to this review branch. A fresh remote tree check confirmed the original GIFT/SKINNY raw data and 48 uploaded Gurobi log files. The author executed `python3 verify_additions.py` successfully before committing. A fresh-clone verification after the push is still recommended before a publication release.
 2. Recover the precise October 29 two-seed provenance, or explain transparently in the release README that the original batch RNG seeds were not retained.
 3. If claiming exact reproduction of confidence intervals, include the underlying bootstrap implementation/seed or mark the reported interval as exploratory. The raw key-level counts are available to compute a new reproducible bootstrap.
 4. Review privacy/licensing, then publish or provide journal-authorized external access after coauthor approval; currently the main repository is private.
