@@ -4,17 +4,17 @@ Source code and experimental data accompanying the manuscript *MILP Search for E
 
 ## Overview
 
-The implementation searches for reduced-round differential trails in substitution–permutation networks using mixed-integer linear programming (MILP). In the first nonlinear layer, the selected input relation is (x' = cx \oplus a), with nonzero field multiplier (c) and cell offset (a). Subsequent nonlinear layers use the conventional XOR difference distribution table (DDT).
+The implementation searches for reduced-round differential trails in substitution–permutation networks using mixed-integer linear programming (MILP). In the first nonlinear layer, the selected input relation is $x' = cx \oplus a$, with nonzero field multiplier $c$ and cell offset (a). Subsequent nonlinear layers use the conventional XOR difference distribution table (DDT).
 
-The search model admits first-layer transitions with nonzero output difference and arbitrary input offset. Its separate inactive-state choice is represented internally by a `(0,0)` sentinel, which is **not** an entry of the inner-(c) difference distribution table (IDDT).
+The search model admits first-layer transitions with nonzero output difference and arbitrary input offset. Its separate inactive-state choice is represented internally by a `(0,0)` sentinel, which is **not** an entry of the inner-$c$ difference distribution table (IDDT).
 
-The repository includes scalar-(c) experiments, four-round extensions, linear-map comparisons, solver output, and reduced-round keyed-encryption measurements. The optimized trail weights and the empirical event frequencies are distinct quantities.
+The repository includes scalar-$c$ experiments, four-round extensions, linear-map comparisons, solver output, and reduced-round keyed-encryption measurements. The optimized trail weights and the empirical event frequencies are distinct quantities.
 
 ## Repository structure
 
 | Directory | Contents |
 | --- | --- |
-| [`scalar/`](scalar/) | Scalar-(c) MILP models, 22 baseline cipher/round instances, solver output, and trail verification |
+| [`scalar/`](scalar/) | Scalar-$c$ MILP models, 22 baseline cipher/round instances, solver output, and trail verification |
 | [`extended_4round/`](extended_4round/) | Exact four-round Midori-64 and KLEIN models and three-polynomial summaries |
 | [`rectangle4_certificates/`](rectangle4_certificates/) | Four-round RECTANGLE solver source, multiplier results, and saved records |
 | [`related_tweakey/`](related_tweakey/) | SKINNY-64 related-tweakey MILP experiments and verification |
@@ -51,7 +51,7 @@ cd Inner-c-differential-MILP-code
 python3 verify_additions.py
 python3 rectangle4_certificates/verify_rectangle4_saved.py
 python3 verification/reproduce_event_statistics.py
-python3 extended_4round/verify_4round_summaries.py
+(cd extended_4round && python3 verify_4round_summaries.py)
 ```
 
 The first script checks archived file digests, event-count totals, the four-bit linear-map enumeration, and selected solver-log statuses. The RECTANGLE script checks the stored four-round records. The statistical script independently computes GIFT-64 and SKINNY-64 event statistics using a fixed bootstrap seed; it is not the original sampling program.
@@ -62,7 +62,7 @@ See [Reproducibility](REPRODUCIBILITY.md) for the verification scope, cipher-spe
 
 ## Reproduce optimization experiments
 
-The baseline scalar-(c) searches use the polynomial `0x13` ((x^4+x+1)). For example, to rerun the three-round RECTANGLE instance:
+The baseline scalar-$c$ searches use the polynomial `0x13` ($x^4+x+1$). For example, to rerun the three-round RECTANGLE instance:
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -81,7 +81,7 @@ Additional optimization instructions are given in the relevant subdirectory READ
 
 ## Data and reproducibility
 
-Recorded empirical totals include 426 XOR and 706 inner-(c) events for five-round GIFT-64, and 550 XOR and 329 inner-(c) events for five-round single-key SKINNY-64, each from 64 million sampled pairs per relation. The SKINNY related-tweakey measurements are a separate experiment with different assumptions; they are not interchangeable with the single-key data.
+Recorded empirical totals include 426 XOR and 706 inner-$c$ events for five-round GIFT-64, and 550 XOR and 329 inner-$c$ events for five-round single-key SKINNY-64, each from 64 million sampled pairs per relation. The SKINNY related-tweakey measurements are a separate experiment with different assumptions; they are not interchangeable with the single-key data.
 
 The original RNG seeds for the two archived SKINNY-64 single-key batches were not retained. The original key-level datasets and generating program are included, but exact replay of those two sampling batches is not established. The confidence-interval script in `verification/` is an independent reconstruction rather than the original bootstrap implementation.
 
